@@ -1,0 +1,37 @@
+erDiagram
+    DATASET ||--o{ MEMBER : "包含"
+    DATASET ||--o{ TASK : "提供样本"
+    TASK ||--o{ OBSERVATION : "产生"
+    TASK ||--o{ EVENT : "记录过程"
+    DATASET {
+        string id "数据集编号"
+        string list_id "Tranco 列表编号"
+        string list_date "榜单日期"
+        string source_url "来源地址"
+    }
+    MEMBER {
+        string dataset_id "所属数据集"
+        int rank "原始排名"
+        string domain "域名"
+    }
+    TASK {
+        string id "实验编号"
+        string status "执行状态"
+        json settings "参数快照"
+        json targets "目标与来源快照"
+        json environment "网络环境"
+    }
+    OBSERVATION {
+        int id "观测编号"
+        int round_number "轮次"
+        string domain "域名"
+        string protocol "IPv4 或 IPv6"
+        int address_index "地址序号"
+        int attempt_number "尝试次数"
+        json payload "阶段结果与原始指标"
+    }
+    EVENT {
+        string task_id "所属实验"
+        string created_at "发生时间"
+        string message "过程说明"
+    }

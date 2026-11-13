@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dualstack-measure"
+version = "2.0.0"
+description = "IPv4/IPv6 双栈网络可达性与性能测量"
+requires-python = ">=3.12"
+dependencies = [
+  "dnspython>=2.7,<3",
+  "pandas>=2.2,<3",
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+  "psutil>=6,<8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "httpx>=0.28,<1"]
+
+[tool.setuptools.packages.find]
+include = ["dualstack*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

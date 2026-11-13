@@ -1,0 +1,32 @@
+const colors=['#0f9d90','#7561d9']
+const number=value=>Number(value).toLocaleString('zh-CN',{maximumFractionDigits:1})
+export const base = {color:colors, textStyle:{fontFamily:'Microsoft YaHei, sans-serif',color:'#65718a'}, grid:{left:55,right:25,top:40,bottom:45}, tooltip:{trigger:'axis'}, legend:{top:0,right:12}, xAxis:{axisLine:{lineStyle:{color:'#e4e8ef'}},axisTick:{show:false}}, yAxis:{splitLine:{lineStyle:{color:'#eff1f5'}}}}
+export function successOption(summary) {
+ const stages=['TCP 连接','TLS 握手','HTTP 响应','访问成功']
+ const series=summary.map(row=>({name:row['协议'],type:'bar',barMaxWidth:26,barGap:'30%',label:{show:true,position:'top',distance:5,fontSize:10,color:'#526179',formatter:point=>point.value==null?'':number(point.value)+'%'},itemStyle:{borderRadius:[4,4,0,0],color:row['协议']==='IPv4'?colors[0]:colors[1]},data:[row['TCP成功率(%)'],row['TLS成功率(%)'],row['HTTP响应率(%)'],row['访问成功率(%)']]}))
+ const vertical={grid:{...base.grid,top:60},xAxis:{...base.xAxis,type:'category',data:stages,min:null,max:null,inverse:false,axisLabel:{interval:0,formatter:'{value}'},splitLine:{show:false}},yAxis:{...base.yAxis,type:'value',data:null,min:0,max:100,inverse:false,axisLabel:{formatter:'{value}%'},axisLine:{show:false},axisTick:{show:false},splitLine:{show:true}},series}
+ // 窄图改成横向柱图，给四个阶段名称和八个百分比各自留出位置。
+ const horizontal={grid:{left:76,right:45,top:42,bottom:35},xAxis:{...base.xAxis,type:'value',data:null,min:0,max:100,inverse:false,axisLabel:{formatter:'{value}%'},splitLine:{show:true,lineStyle:{color:'#eff1f5'}}},yAxis:{type:'category',data:stages,min:null,max:null,inverse:true,axisLabel:{interval:0,formatter:'{value}'},axisLine:{show:false},axisTick:{show:false},splitLine:{show:false}},series:summary.map(row=>({name:row['协议'],barMaxWidth:15,label:{position:'right',distance:5},itemStyle:{borderRadius:[0,4,4,0]}}))}
+ return {...base,title:{text:'各阶段成功率',show:false},tooltip:{trigger:'axis',valueFormatter:value=>value==null?'无数据':number(value)+'%'},...vertical,media:[{query:{maxWidth:420},option:horizontal},{option:vertical}]}
+}
+export function rankGroupOption(groups) {
+ return {...base,title:{text:'各排名范围双栈域名数量',show:false},grid:{left:112,right:48,top:10,bottom:25},legend:{show:false},tooltip:{trigger:'axis',valueFormatter:value=>value+' 个'},xAxis:{...base.xAxis,type:'value',minInterval:1},yAxis:{type:'category',data:groups.map(row=>row.label).reverse(),axisLine:{show:false},axisTick:{show:false}},series:[{type:'bar',name:'双栈域名',barMaxWidth:13,label:{show:true,position:'right',distance:7,color:'#65718a',fontSize:11,formatter:'{c} 个'},itemStyle:{borderRadius:[0,4,4,0],color:'#7561d9'},data:groups.map(row=>row.dualstack).reverse()}]}
+}
+export function scatterOption(pairs) {
+ const maximum=pairs.reduce((maximum,row)=>Math.max(maximum,row.IPv4,row.IPv6),1)*1.05
+ return {...base,title:{text:'IPv4 与 IPv6 首字节耗时对比',show:false},tooltip:{trigger:'item',formatter:p=>p.seriesType==='scatter'?`${p.data[2]}<br>IPv4：${number(p.data[0])} ms<br>IPv6：${number(p.data[1])} ms<br>差值：${number(p.data[1]-p.data[0])} ms`:''},legend:{show:false},xAxis:{...base.xAxis,type:'value',name:'IPv4 / ms',nameLocation:'middle',nameGap:28},yAxis:{...base.yAxis,type:'value',name:'IPv6 / ms'},series:[{type:'scatter',symbolSize:8,itemStyle:{color:'#7561d9',opacity:.7},data:pairs.map(row=>[row.IPv4,row.IPv6,row.domain])},{type:'line',symbol:'none',lineStyle:{color:'#aab2c2',type:'dashed',width:1},data:[[0,0],[maximum,maximum]],silent:true}]}
+}
+export function cdfOption(distribution,metric='ttfb_ms') {
+ return {...base,title:{text:'耗时累计分布',show:false},tooltip:{trigger:'axis',formatter:points=>points.map(p=>`${p.marker}${p.seriesName}：${number(p.data[0])} ms，累计 ${number(p.data[1])}%`).join('<br>')},xAxis:{...base.xAxis,type:'value',name:'耗时 / ms',nameLocation:'middle',nameGap:28},yAxis:{...base.yAxis,type:'value',max:100,axisLabel:{formatter:'{value}%'}},series:['IPv4','IPv6'].map(protocol=>{const values=distribution.filter(row=>row.protocol===protocol&&row[metric]!=null).map(row=>row[metric]).sort((a,b)=>a-b);return {name:protocol,type:'line',showSymbol:false,step:'end',data:values.map((value,index)=>[value,(index+1)/values.length*100])}})}
+}
+export function boxOption(distribution,metric='ttfb_ms') {
+ const quantile=(v,p)=>{const n=(v.length-1)*p,l=Math.floor(n);return v[l]+(v[Math.ceil(n)]-v[l])*(n-l)}
+ const values=['IPv4','IPv6'].map(protocol=>distribution.filter(row=>row.protocol===protocol&&row[metric]!=null).map(row=>row[metric]).sort((a,b)=>a-b))
+ // 箱线图只标中位数，其余分位数在提示框中显示，避免数值挤在一起。
+ return {...base,title:{text:'耗时箱线图',show:false},grid:{...base.grid,right:55},legend:{show:false},xAxis:{...base.xAxis,type:'category',data:['IPv4','IPv6']},yAxis:{...base.yAxis,type:'value',name:'耗时 / ms'},tooltip:{trigger:'item',formatter:p=>{const value=values[p.dataIndex];return value.length?`${p.name}<br>最小值：${number(value[0])} ms<br>25% 分位数：${number(quantile(value,.25))} ms<br>中位数：${number(quantile(value,.5))} ms<br>75% 分位数：${number(quantile(value,.75))} ms<br>最大值：${number(value.at(-1))} ms`:'无数据'}},series:[{type:'boxplot',data:values.map((v,index)=>({value:v.length?[v[0],quantile(v,.25),quantile(v,.5),quantile(v,.75),v.at(-1)]:[],itemStyle:{color:colors[index]+'25',borderColor:colors[index]}}))},{type:'scatter',silent:true,symbolSize:1,itemStyle:{color:'transparent'},label:{show:true,position:'top',distance:6,color:'#526179',fontSize:10,backgroundColor:'#ffffffdd',padding:[2,4],formatter:p=>'中位数 '+number(p.value[1])+' ms'},data:values.flatMap((v,index)=>v.length?[[index,quantile(v,.5)]]:[])}]}
+}
+export function historyOption(observations,metric='ttfb_ms') {
+ const selected=observations.filter(row=>row.address_index===0&&row.attempt_number===1)
+ const groups=[...new Set(selected.map(row=>row.task_id))]
+ return {...base,title:{text:'网站历史耗时',show:false},tooltip:{trigger:'axis',formatter:points=>points.length?new Date(points[0].data[0]).toLocaleString('zh-CN',{hour12:false,timeZone:'Asia/Shanghai'})+'<br>'+points.map(p=>`${p.marker}${p.seriesName}：${p.data[1]==null?'未获得耗时':number(p.data[1])+' ms'}`).join('<br>'):''},xAxis:{...base.xAxis,type:'time'},yAxis:{...base.yAxis,type:'value',name:'耗时 / ms'},series:groups.flatMap(task=>['IPv4','IPv6'].map((protocol,index)=>({name:protocol,type:'line',symbolSize:6,connectNulls:false,lineStyle:{color:colors[index]},itemStyle:{color:colors[index]},data:selected.filter(row=>row.task_id===task&&row.protocol===protocol).map(row=>[new Date(row.measured_at).getTime(),row.access_success?row[metric]:null])})))}
+}
