@@ -1,0 +1,6158 @@
+{
+  "task_id": "5f5dbb72fc54",
+  "status": "completed",
+  "started_at": "2026-12-27T07:54:55.592+00:00",
+  "finished_at": "2026-12-27T08:58:52.239+00:00",
+  "duration_seconds": 3836.647,
+  "settings": {
+    "rounds": 5,
+    "interval_seconds": 30.0,
+    "dns_timeout_seconds": 3.0,
+    "connect_timeout_seconds": 4.0,
+    "request_timeout_seconds": 10.0,
+    "concurrency": 3,
+    "address_mode": "first",
+    "retries": 0,
+    "network_label": "本机双栈网络"
+  },
+  "dataset": {
+    "id": "6bae813cdd7e",
+    "name": "Tranco 2026-11-12",
+    "source": "tranco",
+    "list_id": "947W2",
+    "list_date": "2026-11-12",
+    "source_url": "https://tranco-list.eu/download/947W2/1000000"
+  },
+  "dns_queries": {
+    "IPv4": {
+      "elapsed_ms": {
+        "mean": 81.4270105200154,
+        "median": 39.116900001317845,
+        "p90": 229.55480000200671,
+        "p95": 340.02963499942786,
+        "std": 179.96141249754592
+      },
+      "mean_addresses_when_resolved": 1.9814249363867684,
+      "resolved_percent": 78.6
+    },
+    "IPv6": {
+      "elapsed_ms": {
+        "mean": 82.94534154002976,
+        "median": 38.9278499987995,
+        "p90": 231.02873000134426,
+        "p95": 343.6453950010218,
+        "std": 189.33606081376416
+      },
+      "mean_addresses_when_resolved": 1.905813953488372,
+      "resolved_percent": 34.4
+    }
+  },
+  "rank_groups": {
+    "1-100": {
+      "domains": 100,
+      "a": 77,
+      "aaaa": 44,
+      "dual": 44,
+      "last_round_ipv6_success": 26,
+      "last_round_both_success": 24,
+      "paired_count": 119,
+      "ipv4_median_ms": 658.2379999999999,
+      "ipv6_median_ms": 411.812,
+      "ipv6_faster_count": 81
+    },
+    "101-500": {
+      "domains": 400,
+      "a": 304,
+      "aaaa": 139,
+      "dual": 139,
+      "last_round_ipv6_success": 73,
+      "last_round_both_success": 69,
+      "paired_count": 346,
+      "ipv4_median_ms": 503.4905,
+      "ipv6_median_ms": 407.24699999999996,
+      "ipv6_faster_count": 205
+    },
+    "501-1000": {
+      "domains": 500,
+      "a": 405,
+      "aaaa": 161,
+      "dual": 161,
+      "last_round_ipv6_success": 75,
+      "last_round_both_success": 71,
+      "paired_count": 360,
+      "ipv4_median_ms": 561.9865,
+      "ipv6_median_ms": 398.902,
+      "ipv6_faster_count": 267
+    }
+  },
+  "rounds_with_both_addresses": {
+    "0": 653,
+    "5": 342,
+    "2": 3,
+    "1": 1,
+    "3": 1
+  },
+  "paired_reachability": {
+    "one_success_domains": 27,
+    "stage_matrix_ipv4_by_ipv6": {
+      "HTTP": {
+        "HTTP": 10,
+        "TCP": 0,
+        "TLS": 0,
+        "status": 0,
+        "success": 0,
+        "transfer": 0
+      },
+      "TCP": {
+        "HTTP": 0,
+        "TCP": 612,
+        "TLS": 0,
+        "status": 3,
+        "success": 26,
+        "transfer": 0
+      },
+      "TLS": {
+        "HTTP": 0,
+        "TCP": 39,
+        "TLS": 42,
+        "status": 0,
+        "success": 28,
+        "transfer": 0
+      },
+      "status": {
+        "HTTP": 0,
+        "TCP": 2,
+        "TLS": 0,
+        "status": 95,
+        "success": 0,
+        "transfer": 0
+      },
+      "success": {
+        "HTTP": 0,
+        "TCP": 29,
+        "TLS": 2,
+        "status": 2,
+        "success": 825,
+        "transfer": 0
+      },
+      "transfer": {
+        "HTTP": 0,
+        "TCP": 0,
+        "TLS": 0,
+        "status": 0,
+        "success": 0,
+        "transfer": 5
+      }
+    },
+    "same_failure_stage": 764,
+    "both_tcp_failed": 612,
+    "both_tcp_timeout": 592,
+    "ipv6_address_groups": {
+      "starts_with_2001_double_colon": 317,
+      "unspecified": 15,
+      "tcp_timeouts_in_prefix": 317,
+      "both_failed": 332,
+      "domains": 122
+    }
+  },
+  "response_detail": {
+    "mean_ms": {
+      "to_tcp": {
+        "IPv4": 141.83169212121211,
+        "IPv6": 117.80636121212112
+      },
+      "tls_handshake_ms": {
+        "IPv4": 253.1381284848482,
+        "IPv6": 208.3649769696972
+      },
+      "to_tls": {
+        "IPv4": 394.9698206060606,
+        "IPv6": 326.17133818181844
+      },
+      "after_tls": {
+        "IPv4": 215.85519272727254,
+        "IPv6": 184.4792581818184
+      },
+      "ttfb_ms": {
+        "IPv4": 610.8250133333336,
+        "IPv6": 510.6505963636364
+      }
+    },
+    "tls_and_ttfb_same_leader": 784,
+    "by_response": {
+      "both_200": {
+        "pairs": 168,
+        "ipv6_faster": 108,
+        "median_delta_ms": -61.73900000000003
+      },
+      "both_3xx": {
+        "pairs": 652,
+        "ipv6_faster": 440,
+        "median_delta_ms": -62.902
+      },
+      "other": {
+        "pairs": 5,
+        "ipv6_faster": 5,
+        "median_delta_ms": -537.6859999999999
+      }
+    }
+  },
+  "request_order": {
+    "1": {
+      "pairs": 156,
+      "ipv6_faster": 85,
+      "ipv6_first": 77,
+      "ipv6_faster_when_first": 15,
+      "second_faster": 132,
+      "second_minus_first_median_ms": {
+        "tcp_connect_ms": 1.8880000000000017,
+        "tls_handshake_ms": -367.23,
+        "ttfb_ms": -379.94000000000005
+      },
+      "ttfb_median_ms": {
+        "IPv4": 644.4825000000001,
+        "IPv6": 514.62
+      },
+      "ipv6_minus_ipv4_median_ms": -49.846999999999994
+    },
+    "2": {
+      "pairs": 156,
+      "ipv6_faster": 112,
+      "ipv6_first": 79,
+      "ipv6_faster_when_first": 54,
+      "second_faster": 83,
+      "second_minus_first_median_ms": {
+        "tcp_connect_ms": 1.7034999999999911,
+        "tls_handshake_ms": -7.062500000000014,
+        "ttfb_ms": -11.727999999999994
+      },
+      "ttfb_median_ms": {
+        "IPv4": 414.70099999999996,
+        "IPv6": 352.96299999999997
+      },
+      "ipv6_minus_ipv4_median_ms": -51.12800000000007
+    },
+    "3": {
+      "pairs": 156,
+      "ipv6_faster": 114,
+      "ipv6_first": 77,
+      "ipv6_faster_when_first": 54,
+      "second_faster": 83,
+      "second_minus_first_median_ms": {
+        "tcp_connect_ms": -0.28049999999999997,
+        "tls_handshake_ms": -5.52799999999997,
+        "ttfb_ms": -14.162500000000001
+      },
+      "ttfb_median_ms": {
+        "IPv4": 415.602,
+        "IPv6": 287.201
+      },
+      "ipv6_minus_ipv4_median_ms": -73.82999999999996
+    },
+    "4": {
+      "pairs": 156,
+      "ipv6_faster": 100,
+      "ipv6_first": 79,
+      "ipv6_faster_when_first": 49,
+      "second_faster": 81,
+      "second_minus_first_median_ms": {
+        "tcp_connect_ms": 0.31700000000000195,
+        "tls_handshake_ms": -8.335000000000012,
+        "ttfb_ms": -10.532500000000013
+      },
+      "ttfb_median_ms": {
+        "IPv4": 455.076,
+        "IPv6": 366.9615
+      },
+      "ipv6_minus_ipv4_median_ms": -44.616499999999974
+    },
+    "5": {
+      "pairs": 156,
+      "ipv6_faster": 115,
+      "ipv6_first": 77,
+      "ipv6_faster_when_first": 54,
+      "second_faster": 84,
+      "second_minus_first_median_ms": {
+        "tcp_connect_ms": -0.17050000000000587,
+        "tls_handshake_ms": -15.695499999999981,
+        "ttfb_ms": -12.648000000000025
+      },
+      "ttfb_median_ms": {
+        "IPv4": 536.29,
+        "IPv6": 364.0605
+      },
+      "ipv6_minus_ipv4_median_ms": -128.09599999999998
+    },
+    "2-5": {
+      "pairs": 624,
+      "ipv6_faster": 441,
+      "ipv6_first": 312,
+      "ipv6_faster_when_first": 211,
+      "second_faster": 331,
+      "second_minus_first_median_ms": {
+        "tcp_connect_ms": 0.0309999999999917,
+        "tls_handshake_ms": -8.067500000000006,
+        "ttfb_ms": -11.918999999999983
+      },
+      "ttfb_median_ms": {
+        "IPv4": 459.925,
+        "IPv6": 340.64549999999997
+      },
+      "ipv6_minus_ipv4_median_ms": -66.57049999999998
+    }
+  },
+  "dataset_members": 1000000,
+  "domains": 1000,
+  "observations": 10000,
+  "protocols": {
+    "IPv4": {
+      "observations": 5000,
+      "requests": 3930,
+      "dns": {
+        "no_record": 1064,
+        "ok": 3930,
+        "timeout": 1,
+        "resolver_error": 5
+      },
+      "counts": {
+        "tcp_connected": 2926,
+        "tls_connected": 2653,
+        "response_received": 2633,
+        "access_success": 2378,
+        "timed_out": 1043
+      },
+      "rates_percent": {
+        "tcp_connected": 74.4529262086514,
+        "tls_connected": 67.50636132315522,
+        "response_received": 66.9974554707379,
+        "access_success": 60.50890585241731,
+        "timed_out": 26.539440203562343
+      },
+      "outcomes": {
+        "dns_no_record": 1064,
+        "timeout": 1043,
+        "success": 2378,
+        "tls_error": 204,
+        "tcp_error": 45,
+        "http_error": 255,
+        "transfer_error": 5,
+        "dns_timeout": 1,
+        "dns_resolver_error": 5
+      },
+      "failure_stage": {
+        "TCP": 1004,
+        "TLS": 273,
+        "status": 250,
+        "transfer": 5,
+        "HTTP": 20
+      },
+      "timeout_stage": {
+        "TCP": 959,
+        "TLS": 69,
+        "HTTP": 15
+      },
+      "failed_status_codes": {
+        "403": 158,
+        "404": 67,
+        "400": 5,
+        "504": 5,
+        "520": 5,
+        "503": 10
+      },
+      "success_latency_ms": {
+        "tcp_connect_ms": {
+          "mean": 170.506976450799,
+          "median": 140.468,
+          "p90": 279.73,
+          "p95": 328.87905,
+          "std": 175.53324081242573
+        },
+        "tls_handshake_ms": {
+          "mean": 310.21794028595457,
+          "median": 229.10199999999998,
+          "p90": 699.7475999999999,
+          "p95": 932.5326500000004,
+          "std": 298.8024157380749
+        },
+        "ttfb_ms": {
+          "mean": 717.6221438183347,
+          "median": 673.044,
+          "p90": 1269.193,
+          "p95": 1526.88985,
+          "std": 497.86052490490766
+        },
+        "request_total_ms": {
+          "mean": 762.6219709840202,
+          "median": 691.0965,
+          "p90": 1377.8074000000004,
+          "p95": 1708.5473000000006,
+          "std": 561.3482091810569
+        }
+      },
+      "http_status": {
+        "301": 1612,
+        "302": 318,
+        "403": 158,
+        "404": 67,
+        "200": 378,
+        "308": 37,
+        "400": 5,
+        "504": 5,
+        "307": 33,
+        "520": 5,
+        "503": 10,
+        "204": 5
+      }
+    },
+    "IPv6": {
+      "observations": 5000,
+      "requests": 1720,
+      "dns": {
+        "ok": 1720,
+        "no_record": 3274,
+        "timeout": 1,
+        "resolver_error": 5
+      },
+      "counts": {
+        "tcp_connected": 1038,
+        "tls_connected": 994,
+        "response_received": 984,
+        "access_success": 879,
+        "timed_out": 667
+      },
+      "rates_percent": {
+        "tcp_connected": 60.34883720930233,
+        "tls_connected": 57.7906976744186,
+        "response_received": 57.20930232558139,
+        "access_success": 51.104651162790695,
+        "timed_out": 38.77906976744186
+      },
+      "outcomes": {
+        "success": 879,
+        "dns_no_record": 3274,
+        "timeout": 667,
+        "http_error": 105,
+        "tcp_error": 20,
+        "tls_error": 44,
+        "transfer_error": 5,
+        "dns_timeout": 1,
+        "dns_resolver_error": 5
+      },
+      "failure_stage": {
+        "TCP": 682,
+        "status": 100,
+        "TLS": 44,
+        "transfer": 5,
+        "HTTP": 10
+      },
+      "timeout_stage": {
+        "TCP": 662,
+        "HTTP": 5
+      },
+      "failed_status_codes": {
+        "403": 69,
+        "404": 19,
+        "400": 5,
+        "520": 5,
+        "503": 2
+      },
+      "success_latency_ms": {
+        "tcp_connect_ms": {
+          "mean": 116.48728896473264,
+          "median": 53.848,
+          "p90": 253.0474,
+          "p95": 271.711699999999,
+          "std": 102.98962352283003
+        },
+        "tls_handshake_ms": {
+          "mean": 207.35532650739475,
+          "median": 102.24500000000002,
+          "p90": 486.7196,
+          "p95": 612.2614999999994,
+          "std": 227.0225876689945
+        },
+        "ttfb_ms": {
+          "mean": 507.34448009101254,
+          "median": 405.96900000000005,
+          "p90": 1007.7818,
+          "p95": 1146.553999999999,
+          "std": 382.162014757989
+        },
+        "request_total_ms": {
+          "mean": 551.367544937429,
+          "median": 429.533,
+          "p90": 1089.1946000000003,
+          "p95": 1428.2946999999997,
+          "std": 445.11912350817715
+        }
+      },
+      "http_status": {
+        "301": 519,
+        "302": 157,
+        "200": 188,
+        "403": 69,
+        "404": 19,
+        "400": 5,
+        "307": 10,
+        "308": 10,
+        "520": 5,
+        "503": 2
+      }
+    }
+  },
+  "rounds": {
+    "1": {
+      "IPv4": {
+        "observations": 1000,
+        "requests": 786,
+        "dns": {
+          "no_record": 212,
+          "ok": 786,
+          "timeout": 1,
+          "resolver_error": 1
+        },
+        "counts": {
+          "tcp_connected": 584,
+          "tls_connected": 527,
+          "response_received": 521,
+          "access_success": 471,
+          "timed_out": 215
+        },
+        "rates_percent": {
+          "tcp_connected": 74.30025445292621,
+          "tls_connected": 67.04834605597965,
+          "response_received": 66.2849872773537,
+          "access_success": 59.92366412213741,
+          "timed_out": 27.353689567430024
+        },
+        "outcomes": {
+          "dns_no_record": 212,
+          "timeout": 215,
+          "success": 471,
+          "tls_error": 40,
+          "tcp_error": 9,
+          "http_error": 50,
+          "transfer_error": 1,
+          "dns_timeout": 1,
+          "dns_resolver_error": 1
+        },
+        "failure_stage": {
+          "TCP": 202,
+          "TLS": 57,
+          "status": 49,
+          "transfer": 1,
+          "HTTP": 6
+        },
+        "timeout_stage": {
+          "TCP": 193,
+          "TLS": 17,
+          "HTTP": 5
+        },
+        "failed_status_codes": {
+          "403": 31,
+          "404": 13,
+          "400": 1,
+          "504": 1,
+          "520": 1,
+          "503": 2
+        },
+        "success_latency_ms": {
+          "tcp_connect_ms": {
+            "mean": 151.79017834394904,
+            "median": 157.153,
+            "p90": 262.36699999999996,
+            "p95": 302.5765,
+            "std": 122.78511601610056
+          },
+          "tls_handshake_ms": {
+            "mean": 538.3159957537155,
+            "median": 469.84800000000007,
+            "p90": 1079.93,
+            "p95": 1282.151,
+            "std": 431.5680116201454
+          },
+          "ttfb_ms": {
+            "mean": 916.501796178344,
+            "median": 829.106,
+            "p90": 1616.302,
+            "p95": 1853.67,
+            "std": 576.576695104846
+          },
+          "request_total_ms": {
+            "mean": 957.568925690021,
+            "median": 860.672,
+            "p90": 1688.291,
+            "p95": 1970.4089999999999,
+            "std": 615.9307127185697
+          }
+        },
+        "http_status": {
+          "301": 321,
+          "302": 62,
+          "403": 31,
+          "404": 13,
+          "200": 75,
+          "308": 7,
+          "400": 1,
+          "504": 1,
+          "307": 6,
+          "520": 1,
+          "503": 2,
+          "204": 1
+        }
+      },
+      "IPv6": {
+        "observations": 1000,
+        "requests": 344,
+        "dns": {
+          "ok": 344,
+          "no_record": 654,
+          "timeout": 1,
+          "resolver_error": 1
+        },
+        "counts": {
+          "tcp_connected": 207,
+          "tls_connected": 198,
+          "response_received": 196,
+          "access_success": 175,
+          "timed_out": 134
+        },
+        "rates_percent": {
+          "tcp_connected": 60.17441860465116,
+          "tls_connected": 57.55813953488372,
+          "response_received": 56.97674418604651,
+          "access_success": 50.872093023255815,
+          "timed_out": 38.95348837209303
+        },
+        "outcomes": {
+          "success": 175,
+          "dns_no_record": 654,
+          "timeout": 134,
+          "http_error": 21,
+          "tcp_error": 4,
+          "tls_error": 9,
+          "transfer_error": 1,
+          "dns_timeout": 1,
+          "dns_resolver_error": 1
+        },
+        "failure_stage": {
+          "TCP": 137,
+          "status": 20,
+          "TLS": 9,
+          "transfer": 1,
+          "HTTP": 2
+        },
+        "timeout_stage": {
+          "TCP": 133,
+          "HTTP": 1
+        },
+        "failed_status_codes": {
+          "403": 13,
+          "404": 4,
+          "400": 1,
+          "520": 1,
+          "503": 1
+        },
+        "success_latency_ms": {
+          "tcp_connect_ms": {
+            "mean": 113.72009142857145,
+            "median": 53.595000000000006,
+            "p90": 246.3348,
+            "p95": 268.44859999999994,
+            "std": 104.86846114747689
+          },
+          "tls_handshake_ms": {
+            "mean": 370.1223942857143,
+            "median": 265.6569999999999,
+            "p90": 918.3502,
+            "p95": 1028.2145999999996,
+            "std": 370.3364225054521
+          },
+          "ttfb_ms": {
+            "mean": 658.6353257142857,
+            "median": 534.18,
+            "p90": 1352.8101999999997,
+            "p95": 1514.9045999999998,
+            "std": 487.948701408208
+          },
+          "request_total_ms": {
+            "mean": 702.1738857142857,
+            "median": 557.044,
+            "p90": 1420.6355999999998,
+            "p95": 1627.3302999999999,
+            "std": 535.2457896829779
+          }
+        },
+        "http_status": {
+          "301": 103,
+          "302": 31,
+          "200": 38,
+          "403": 13,
+          "404": 4,
+          "400": 1,
+          "307": 2,
+          "308": 2,
+          "520": 1,
+          "503": 1
+        }
+      }
+    },
+    "2": {
+      "IPv4": {
+        "observations": 1000,
+        "requests": 786,
+        "dns": {
+          "ok": 786,
+          "no_record": 213,
+          "resolver_error": 1
+        },
+        "counts": {
+          "tcp_connected": 587,
+          "tls_connected": 530,
+          "response_received": 527,
+          "access_success": 476,
+          "timed_out": 209
+        },
+        "rates_percent": {
+          "tcp_connected": 74.68193384223919,
+          "tls_connected": 67.43002544529261,
+          "response_received": 67.04834605597965,
+          "access_success": 60.55979643765903,
+          "timed_out": 26.590330788804074
+        },
+        "outcomes": {
+          "success": 476,
+          "timeout": 209,
+          "dns_no_record": 213,
+          "tls_error": 40,
+          "tcp_error": 9,
+          "http_error": 51,
+          "transfer_error": 1,
+          "dns_resolver_error": 1
+        },
+        "failure_stage": {
+          "TCP": 199,
+          "TLS": 57,
+          "status": 50,
+          "transfer": 1,
+          "HTTP": 3
+        },
+        "timeout_stage": {
+          "TCP": 190,
+          "TLS": 17,
+          "HTTP": 2
+        },
+        "failed_status_codes": {
+          "403": 32,
+          "404": 13,
+          "400": 1,
+          "504": 1,
+          "520": 1,
+          "503": 2
+        },
+        "success_latency_ms": {
+          "tcp_connect_ms": {
+            "mean": 158.32147689075634,
+            "median": 173.3125,
+            "p90": 260.2255,
+            "p95": 300.38875,
+            "std": 142.11614700676304
+          },
+          "tls_handshake_ms": {
+            "mean": 254.94736134453782,
+            "median": 211.937,
+            "p90": 517.185,
+            "p95": 712.69375,
+            "std": 233.19230782502623
+          },
+          "ttfb_ms": {
+            "mean": 642.9671743697479,
+            "median": 639.674,
+            "p90": 1098.6930000000002,
+            "p95": 1309.07375,
+            "std": 443.83730062949996
+          },
+          "request_total_ms": {
+            "mean": 689.6404978991596,
+            "median": 648.4069999999999,
+            "p90": 1218.7890000000002,
+            "p95": 1581.82,
+            "std": 521.8380301125769
+          }
+        },
+        "http_status": {
+          "301": 324,
+          "302": 62,
+          "403": 32,
+          "404": 13,
+          "200": 76,
+          "308": 7,
+          "400": 1,
+          "504": 1,
+          "307": 7,
+          "520": 1,
+          "503": 2,
+          "204": 1
+        }
+      },
+      "IPv6": {
+        "observations": 1000,
+        "requests": 344,
+        "dns": {
+          "no_record": 655,
+          "ok": 344,
+          "resolver_error": 1
+        },
+        "counts": {
+          "tcp_connected": 209,
+          "tls_connected": 201,
+          "response_received": 199,
+          "access_success": 178,
+          "timed_out": 132
+        },
+        "rates_percent": {
+          "tcp_connected": 60.75581395348837,
+          "tls_connected": 58.43023255813954,
+          "response_received": 57.84883720930233,
+          "access_success": 51.74418604651163,
+          "timed_out": 38.372093023255815
+        },
+        "outcomes": {
+          "dns_no_record": 655,
+          "success": 178,
+          "timeout": 132,
+          "http_error": 21,
+          "tcp_error": 4,
+          "tls_error": 8,
+          "transfer_error": 1,
+          "dns_resolver_error": 1
+        },
+        "failure_stage": {
+          "TCP": 135,
+          "status": 20,
+          "TLS": 8,
+          "transfer": 1,
+          "HTTP": 2
+        },
+        "timeout_stage": {
+          "TCP": 131,
+          "HTTP": 1
+        },
+        "failed_status_codes": {
+          "403": 14,
+          "404": 4,
+          "400": 1,
+          "520": 1
+        },
+        "success_latency_ms": {
+          "tcp_connect_ms": {
+            "mean": 115.2914775280899,
+            "median": 53.907,
+            "p90": 245.3624,
+            "p95": 258.7477,
+            "std": 98.08409668159321
+          },
+          "tls_handshake_ms": {
+            "mean": 177.32930337078648,
+            "median": 98.94399999999999,
+            "p90": 389.3869,
+            "p95": 504.90725000000003,
+            "std": 164.8658289897689
+          },
+          "ttfb_ms": {
+            "mean": 494.794775280899,
+            "median": 378.959,
+            "p90": 982.1223000000002,
+            "p95": 1108.8051,
+            "std": 375.5762094341754
+          },
+          "request_total_ms": {
+            "mean": 542.1185337078651,
+            "median": 395.5135,
+            "p90": 1080.351,
+            "p95": 1414.9726500000002,
+            "std": 444.40158854547514
+          }
+        },
+        "http_status": {
+          "301": 105,
+          "302": 32,
+          "200": 38,
+          "403": 14,
+          "404": 4,
+          "400": 1,
+          "307": 2,
+          "308": 2,
+          "520": 1
+        }
+      }
+    },
+    "3": {
+      "IPv4": {
+        "observations": 1000,
+        "requests": 786,
+        "dns": {
+          "no_record": 213,
+          "ok": 786,
+          "resolver_error": 1
+        },
+        "counts": {
+          "tcp_connected": 581,
+          "tls_connected": 527,
+          "response_received": 523,
+          "access_success": 471,
+          "timed_out": 212
+        },
+        "rates_percent": {
+          "tcp_connected": 73.91857506361323,
+          "tls_connected": 67.04834605597965,
+          "response_received": 66.53944020356234,
+          "access_success": 59.92366412213741,
+          "timed_out": 26.97201017811705
+        },
+        "outcomes": {
+          "dns_no_record": 213,
+          "timeout": 212,
+          "success": 471,
+          "tls_error": 41,
+          "tcp_error": 9,
+          "http_error": 52,
+          "transfer_error": 1,
+          "dns_resolver_error": 1
+        },
+        "failure_stage": {
+          "TCP": 205,
+          "TLS": 54,
+          "status": 51,
+          "HTTP": 4,
+          "transfer": 1
+        },
+        "timeout_stage": {
+          "TCP": 196,
+          "HTTP": 3,
+          "TLS": 13
+        },
+        "failed_status_codes": {
+          "403": 32,
+          "404": 14,
+          "400": 1,
+          "504": 1,
+          "520": 1,
+          "503": 2
+        },
+        "success_latency_ms": {
+          "tcp_connect_ms": {
+            "mean": 173.25040552016983,
+            "median": 110.61099999999999,
+            "p90": 280.503,
+            "p95": 341.21000000000004,
+            "std": 186.40119936559142
+          },
+          "tls_handshake_ms": {
+            "mean": 249.73888959660295,
+            "median": 220.03400000000002,
+            "p90": 522.255,
+            "p95": 652.5795,
+            "std": 204.40321041082404
+          },
+          "ttfb_ms": {
+            "mean": 658.9237112526539,
+            "median": 652.818,
+            "p90": 1151.694,
+            "p95": 1303.7799999999997,
+            "std": 460.6403948858559
+          },
+          "request_total_ms": {
+            "mean": 699.073974522293,
+            "median": 667.995,
+            "p90": 1247.5020000000002,
+            "p95": 1540.8470000000002,
+            "std": 509.00777239699227
+          }
+        },
+        "http_status": {
+          "301": 321,
+          "302": 64,
+          "403": 32,
+          "404": 14,
+          "200": 73,
+          "308": 7,
+          "400": 1,
+          "504": 1,
+          "307": 6,
+          "520": 1,
+          "503": 2,
+          "204": 1
+        }
+      },
+      "IPv6": {
+        "observations": 1000,
+        "requests": 344,
+        "dns": {
+          "ok": 344,
+          "no_record": 655,
+          "resolver_error": 1
+        },
+        "counts": {
+          "tcp_connected": 208,
+          "tls_connected": 199,
+          "response_received": 197,
+          "access_success": 176,
+          "timed_out": 133
+        },
+        "rates_percent": {
+          "tcp_connected": 60.46511627906976,
+          "tls_connected": 57.84883720930233,
+          "response_received": 57.26744186046512,
+          "access_success": 51.162790697674424,
+          "timed_out": 38.662790697674424
+        },
+        "outcomes": {
+          "success": 176,
+          "dns_no_record": 655,
+          "timeout": 133,
+          "http_error": 21,
+          "tcp_error": 4,
+          "tls_error": 9,
+          "transfer_error": 1,
+          "dns_resolver_error": 1
+        },
+        "failure_stage": {
+          "TCP": 136,
+          "status": 20,
+          "TLS": 9,
+          "transfer": 1,
+          "HTTP": 2
+        },
+        "timeout_stage": {
+          "TCP": 132,
+          "HTTP": 1
+        },
+        "failed_status_codes": {
+          "403": 14,
+          "404": 4,
+          "400": 1,
+          "520": 1
+        },
+        "success_latency_ms": {
+          "tcp_connect_ms": {
+            "mean": 114.4628068181818,
+            "median": 55.56099999999999,
+            "p90": 249.2905,
+            "p95": 266.06125,
+            "std": 102.83285900393156
+          },
+          "tls_handshake_ms": {
+            "mean": 164.17082954545455,
+            "median": 86.47649999999999,
+            "p90": 367.05449999999996,
+            "p95": 515.0989999999999,
+            "std": 155.56079500327445
+          },
+          "ttfb_ms": {
+            "mean": 450.17438636363636,
+            "median": 314.179,
+            "p90": 908.948,
+            "p95": 1055.8457500000002,
+            "std": 328.1585674051035
+          },
+          "request_total_ms": {
+            "mean": 492.25184659090905,
+            "median": 357.3175,
+            "p90": 1051.585,
+            "p95": 1206.2869999999998,
+            "std": 396.1525872209117
+          }
+        },
+        "http_status": {
+          "301": 104,
+          "302": 32,
+          "200": 37,
+          "403": 14,
+          "404": 4,
+          "400": 1,
+          "307": 2,
+          "308": 2,
+          "520": 1
+        }
+      }
+    },
+    "4": {
+      "IPv4": {
+        "observations": 1000,
+        "requests": 786,
+        "dns": {
+          "ok": 786,
+          "no_record": 213,
+          "resolver_error": 1
+        },
+        "counts": {
+          "tcp_connected": 590,
+          "tls_connected": 536,
+          "response_received": 533,
+          "access_success": 482,
+          "timed_out": 201
+        },
+        "rates_percent": {
+          "tcp_connected": 75.06361323155217,
+          "tls_connected": 68.19338422391857,
+          "response_received": 67.8117048346056,
+          "access_success": 61.32315521628499,
+          "timed_out": 25.572519083969464
+        },
+        "outcomes": {
+          "success": 482,
+          "timeout": 201,
+          "dns_no_record": 213,
+          "tls_error": 42,
+          "tcp_error": 9,
+          "http_error": 51,
+          "transfer_error": 1,
+          "dns_resolver_error": 1
+        },
+        "failure_stage": {
+          "TCP": 196,
+          "TLS": 54,
+          "status": 50,
+          "transfer": 1,
+          "HTTP": 3
+        },
+        "timeout_stage": {
+          "TCP": 187,
+          "TLS": 12,
+          "HTTP": 2
+        },
+        "failed_status_codes": {
+          "403": 31,
+          "404": 14,
+          "400": 1,
+          "504": 1,
+          "520": 1,
+          "503": 2
+        },
+        "success_latency_ms": {
+          "tcp_connect_ms": {
+            "mean": 169.5101307053942,
+            "median": 114.52250000000001,
+            "p90": 275.0218000000001,
+            "p95": 323.61254999999994,
+            "std": 215.5874082139614
+          },
+          "tls_handshake_ms": {
+            "mean": 242.3260145228216,
+            "median": 206.49200000000002,
+            "p90": 493.17179999999996,
+            "p95": 564.9063499999999,
+            "std": 231.31880876526193
+          },
+          "ttfb_ms": {
+            "mean": 647.2450414937761,
+            "median": 624.7255,
+            "p90": 1091.1336000000001,
+            "p95": 1239.2171999999998,
+            "std": 486.4858592216319
+          },
+          "request_total_ms": {
+            "mean": 695.3899979253113,
+            "median": 637.3115,
+            "p90": 1167.0933000000005,
+            "p95": 1557.4194499999999,
+            "std": 568.2085775063941
+          }
+        },
+        "http_status": {
+          "301": 322,
+          "302": 65,
+          "403": 31,
+          "404": 14,
+          "200": 78,
+          "308": 9,
+          "400": 1,
+          "504": 1,
+          "307": 8,
+          "520": 1,
+          "503": 2,
+          "204": 1
+        }
+      },
+      "IPv6": {
+        "observations": 1000,
+        "requests": 344,
+        "dns": {
+          "no_record": 655,
+          "ok": 344,
+          "resolver_error": 1
+        },
+        "counts": {
+          "tcp_connected": 207,
+          "tls_connected": 198,
+          "response_received": 196,
+          "access_success": 176,
+          "timed_out": 134
+        },
+        "rates_percent": {
+          "tcp_connected": 60.17441860465116,
+          "tls_connected": 57.55813953488372,
+          "response_received": 56.97674418604651,
+          "access_success": 51.162790697674424,
+          "timed_out": 38.95348837209303
+        },
+        "outcomes": {
+          "dns_no_record": 655,
+          "success": 176,
+          "timeout": 134,
+          "http_error": 20,
+          "tcp_error": 4,
+          "tls_error": 9,
+          "transfer_error": 1,
+          "dns_resolver_error": 1
+        },
+        "failure_stage": {
+          "TCP": 137,
+          "status": 19,
+          "TLS": 9,
+          "transfer": 1,
+          "HTTP": 2
+        },
+        "timeout_stage": {
+          "TCP": 133,
+          "HTTP": 1
+        },
+        "failed_status_codes": {
+          "403": 14,
+          "404": 3,
+          "400": 1,
+          "520": 1
+        },
+        "success_latency_ms": {
+          "tcp_connect_ms": {
+            "mean": 117.29363636363637,
+            "median": 63.5115,
+            "p90": 255.89,
+            "p95": 274.56975,
+            "std": 96.60495771237557
+          },
+          "tls_handshake_ms": {
+            "mean": 163.2516761363636,
+            "median": 98.47399999999999,
+            "p90": 338.255,
+            "p95": 473.70074999999997,
+            "std": 134.97786924670368
+          },
+          "ttfb_ms": {
+            "mean": 474.99618749999996,
+            "median": 375.82450000000006,
+            "p90": 922.6975,
+            "p95": 1047.4895,
+            "std": 341.3314163958108
+          },
+          "request_total_ms": {
+            "mean": 517.9792954545454,
+            "median": 395.021,
+            "p90": 1015.538,
+            "p95": 1361.6415000000002,
+            "std": 411.6628109888455
+          }
+        },
+        "http_status": {
+          "301": 105,
+          "302": 31,
+          "200": 37,
+          "403": 14,
+          "404": 3,
+          "400": 1,
+          "307": 2,
+          "308": 2,
+          "520": 1
+        }
+      }
+    },
+    "5": {
+      "IPv4": {
+        "observations": 1000,
+        "requests": 786,
+        "dns": {
+          "no_record": 213,
+          "ok": 786,
+          "resolver_error": 1
+        },
+        "counts": {
+          "tcp_connected": 584,
+          "tls_connected": 533,
+          "response_received": 529,
+          "access_success": 478,
+          "timed_out": 206
+        },
+        "rates_percent": {
+          "tcp_connected": 74.30025445292621,
+          "tls_connected": 67.8117048346056,
+          "response_received": 67.30279898218829,
+          "access_success": 60.81424936386769,
+          "timed_out": 26.208651399491096
+        },
+        "outcomes": {
+          "dns_no_record": 213,
+          "timeout": 206,
+          "success": 478,
+          "tls_error": 41,
+          "tcp_error": 9,
+          "http_error": 51,
+          "transfer_error": 1,
+          "dns_resolver_error": 1
+        },
+        "failure_stage": {
+          "TCP": 202,
+          "TLS": 51,
+          "status": 50,
+          "HTTP": 4,
+          "transfer": 1
+        },
+        "timeout_stage": {
+          "TCP": 193,
+          "HTTP": 3,
+          "TLS": 10
+        },
+        "failed_status_codes": {
+          "403": 32,
+          "404": 13,
+          "400": 1,
+          "504": 1,
+          "520": 1,
+          "503": 2
+        },
+        "success_latency_ms": {
+          "tcp_connect_ms": {
+            "mean": 199.38612761506278,
+            "median": 193.03199999999998,
+            "p90": 303.5837,
+            "p95": 396.7957999999999,
+            "std": 190.0897126200831
+          },
+          "tls_handshake_ms": {
+            "mean": 268.5529874476988,
+            "median": 233.675,
+            "p90": 549.6761000000001,
+            "p95": 626.2877999999998,
+            "std": 218.3858237237694
+          },
+          "ttfb_ms": {
+            "mean": 724.8024246861925,
+            "median": 716.229,
+            "p90": 1200.8697000000002,
+            "p95": 1411.2775499999998,
+            "std": 458.9509602407395
+          },
+          "request_total_ms": {
+            "mean": 773.617960251046,
+            "median": 732.3344999999999,
+            "p90": 1313.2245,
+            "p95": 1618.8131999999998,
+            "std": 541.2253085409881
+          }
+        },
+        "http_status": {
+          "301": 324,
+          "302": 65,
+          "403": 32,
+          "404": 13,
+          "200": 76,
+          "308": 7,
+          "400": 1,
+          "504": 1,
+          "307": 6,
+          "520": 1,
+          "503": 2,
+          "204": 1
+        }
+      },
+      "IPv6": {
+        "observations": 1000,
+        "requests": 344,
+        "dns": {
+          "ok": 344,
+          "no_record": 655,
+          "resolver_error": 1
+        },
+        "counts": {
+          "tcp_connected": 207,
+          "tls_connected": 198,
+          "response_received": 196,
+          "access_success": 174,
+          "timed_out": 134
+        },
+        "rates_percent": {
+          "tcp_connected": 60.17441860465116,
+          "tls_connected": 57.55813953488372,
+          "response_received": 56.97674418604651,
+          "access_success": 50.58139534883721,
+          "timed_out": 38.95348837209303
+        },
+        "outcomes": {
+          "success": 174,
+          "dns_no_record": 655,
+          "timeout": 134,
+          "http_error": 22,
+          "tcp_error": 4,
+          "tls_error": 9,
+          "transfer_error": 1,
+          "dns_resolver_error": 1
+        },
+        "failure_stage": {
+          "TCP": 137,
+          "status": 21,
+          "TLS": 9,
+          "transfer": 1,
+          "HTTP": 2
+        },
+        "timeout_stage": {
+          "TCP": 133,
+          "HTTP": 1
+        },
+        "failed_status_codes": {
+          "403": 14,
+          "404": 4,
+          "400": 1,
+          "520": 1,
+          "503": 1
+        },
+        "success_latency_ms": {
+          "tcp_connect_ms": {
+            "mean": 121.72582758620689,
+            "median": 50.299,
+            "p90": 258.0589,
+            "p95": 338.82029999999986,
+            "std": 112.90954017856181
+          },
+          "tls_handshake_ms": {
+            "mean": 162.66055172413795,
+            "median": 85.9985,
+            "p90": 374.23470000000003,
+            "p95": 483.20964999999995,
+            "std": 138.91464030043014
+          },
+          "ttfb_ms": {
+            "mean": 458.569683908046,
+            "median": 376.04,
+            "p90": 937.6286000000002,
+            "p95": 1011.2521,
+            "std": 317.0797761405278
+          },
+          "request_total_ms": {
+            "mean": 502.72334482758623,
+            "median": 389.17650000000003,
+            "p90": 964.4392,
+            "p95": 1109.7163999999998,
+            "std": 393.70180097401254
+          }
+        },
+        "http_status": {
+          "301": 102,
+          "302": 31,
+          "200": 38,
+          "403": 14,
+          "404": 4,
+          "400": 1,
+          "307": 2,
+          "308": 2,
+          "520": 1,
+          "503": 1
+        }
+      }
+    }
+  },
+  "deployment": {
+    "无A/AAAA": 213,
+    "仅IPv4": 442,
+    "双栈": 344,
+    "待确认": 1
+  },
+  "comparable_pairs": 1720,
+  "comparable_domains": 347,
+  "comparable_protocols": {
+    "IPv4": {
+      "observations": 1720,
+      "requests": 1720,
+      "dns": {
+        "ok": 1720
+      },
+      "counts": {
+        "tcp_connected": 1079,
+        "tls_connected": 970,
+        "response_received": 960,
+        "access_success": 858,
+        "timed_out": 659
+      },
+      "rates_percent": {
+        "tcp_connected": 62.73255813953489,
+        "tls_connected": 56.395348837209305,
+        "response_received": 55.81395348837209,
+        "access_success": 49.883720930232556,
+        "timed_out": 38.31395348837209
+      },
+      "outcomes": {
+        "success": 858,
+        "tls_error": 81,
+        "http_error": 102,
+        "timeout": 659,
+        "transfer_error": 5,
+        "tcp_error": 15
+      },
+      "failure_stage": {
+        "TLS": 109,
+        "status": 97,
+        "TCP": 641,
+        "transfer": 5,
+        "HTTP": 10
+      },
+      "timeout_stage": {
+        "TCP": 626,
+        "TLS": 28,
+        "HTTP": 5
+      },
+      "failed_status_codes": {
+        "404": 17,
+        "403": 70,
+        "520": 5,
+        "400": 5
+      },
+      "success_latency_ms": {
+        "tcp_connect_ms": {
+          "mean": 144.2008065268065,
+          "median": 88.10600000000001,
+          "p90": 265.0639,
+          "p95": 300.33715,
+          "std": 147.3237824889666
+        },
+        "tls_handshake_ms": {
+          "mean": 255.80750116550118,
+          "median": 145.27800000000002,
+          "p90": 526.1889000000006,
+          "p95": 793.7037,
+          "std": 296.7716704176091
+        },
+        "ttfb_ms": {
+          "mean": 617.6444778554778,
+          "median": 566.96,
+          "p90": 1119.7966000000001,
+          "p95": 1451.0030000000002,
+          "std": 477.8958576071954
+        },
+        "request_total_ms": {
+          "mean": 667.9065757575756,
+          "median": 580.8025,
+          "p90": 1326.0967000000014,
+          "p95": 1571.2637499999998,
+          "std": 547.3207518250009
+        }
+      },
+      "http_status": {
+        "301": 529,
+        "302": 144,
+        "200": 170,
+        "404": 17,
+        "403": 70,
+        "307": 10,
+        "520": 5,
+        "308": 10,
+        "400": 5
+      }
+    },
+    "IPv6": {
+      "observations": 1720,
+      "requests": 1720,
+      "dns": {
+        "ok": 1720
+      },
+      "counts": {
+        "tcp_connected": 1038,
+        "tls_connected": 994,
+        "response_received": 984,
+        "access_success": 879,
+        "timed_out": 667
+      },
+      "rates_percent": {
+        "tcp_connected": 60.34883720930233,
+        "tls_connected": 57.7906976744186,
+        "response_received": 57.20930232558139,
+        "access_success": 51.104651162790695,
+        "timed_out": 38.77906976744186
+      },
+      "outcomes": {
+        "success": 879,
+        "timeout": 667,
+        "tls_error": 44,
+        "http_error": 105,
+        "transfer_error": 5,
+        "tcp_error": 20
+      },
+      "failure_stage": {
+        "TCP": 682,
+        "TLS": 44,
+        "status": 100,
+        "transfer": 5,
+        "HTTP": 10
+      },
+      "timeout_stage": {
+        "TCP": 662,
+        "HTTP": 5
+      },
+      "failed_status_codes": {
+        "404": 19,
+        "403": 69,
+        "520": 5,
+        "400": 5,
+        "503": 2
+      },
+      "success_latency_ms": {
+        "tcp_connect_ms": {
+          "mean": 116.48728896473264,
+          "median": 53.848,
+          "p90": 253.0474,
+          "p95": 271.711699999999,
+          "std": 102.98962352283003
+        },
+        "tls_handshake_ms": {
+          "mean": 207.35532650739475,
+          "median": 102.24500000000002,
+          "p90": 486.7196,
+          "p95": 612.2614999999994,
+          "std": 227.02258766899453
+        },
+        "ttfb_ms": {
+          "mean": 507.3444800910125,
+          "median": 405.96900000000005,
+          "p90": 1007.7818,
+          "p95": 1146.553999999999,
+          "std": 382.162014757989
+        },
+        "request_total_ms": {
+          "mean": 551.3675449374289,
+          "median": 429.533,
+          "p90": 1089.1946000000003,
+          "p95": 1428.2946999999997,
+          "std": 445.11912350817715
+        }
+      },
+      "http_status": {
+        "301": 519,
+        "302": 157,
+        "200": 188,
+        "404": 19,
+        "403": 69,
+        "307": 10,
+        "520": 5,
+        "308": 10,
+        "400": 5,
+        "503": 2
+      }
+    }
+  },
+  "success_combinations": {
+    "IPv4=True,IPv6=True": 825,
+    "IPv4=True,IPv6=False": 33,
+    "IPv4=False,IPv6=False": 808,
+    "IPv4=False,IPv6=True": 54
+  },
+  "paired_count": 825,
+  "paired_domains": 170,
+  "paired_count_by_round": {
+    "1": 165,
+    "2": 166,
+    "3": 164,
+    "4": 166,
+    "5": 164
+  },
+  "paired_ttfb_ms": {
+    "aboutads.info": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        233.937,
+        259.365,
+        241.362,
+        276.983,
+        329.209
+      ],
+      "IPv6": [
+        593.205,
+        138.028,
+        177.129,
+        156.046,
+        146.839
+      ]
+    },
+    "addtoany.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        145.204,
+        148.045,
+        277.028,
+        260.916,
+        279.642
+      ],
+      "IPv6": [
+        453.48,
+        145.574,
+        163.699,
+        140.613,
+        138.945
+      ]
+    },
+    "adobe.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        143.185,
+        178.197,
+        148.05,
+        181.051,
+        766.377
+      ],
+      "IPv6": [
+        131.015,
+        126.964,
+        134.316,
+        155.078,
+        135.768
+      ]
+    },
+    "adsafeprotected.com": {
+      "round_number": [
+        2,
+        3
+      ],
+      "IPv4": [
+        615.236,
+        667.331
+      ],
+      "IPv6": [
+        664.908,
+        628.615
+      ]
+    },
+    "adsrvr.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        877.072,
+        827.334,
+        1282.194,
+        917.192,
+        520.922
+      ],
+      "IPv6": [
+        440.212,
+        776.311,
+        1569.304,
+        1254.948,
+        758.968
+      ]
+    },
+    "aliyun.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        319.78,
+        199.817,
+        212.378,
+        215.133,
+        200.01
+      ],
+      "IPv6": [
+        225.029,
+        253.759,
+        215.09,
+        226.349,
+        509.505
+      ]
+    },
+    "anthropic.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        545.77,
+        281.612,
+        358.66,
+        252.146,
+        554.855
+      ],
+      "IPv6": [
+        791.853,
+        139.486,
+        154.599,
+        141.031,
+        163.332
+      ]
+    },
+    "anydesk.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        538.615,
+        166.204,
+        219.568,
+        188.367,
+        329.238
+      ],
+      "IPv6": [
+        165.165,
+        140.744,
+        137.104,
+        145.447,
+        136.88
+      ]
+    },
+    "apache.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1069.806,
+        142.121,
+        218.62,
+        151.191,
+        274.232
+      ],
+      "IPv6": [
+        288.427,
+        311.936,
+        287.645,
+        542.411,
+        289.854
+      ]
+    },
+    "apple.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        146.023,
+        575.864,
+        143.559,
+        129.863,
+        152.069
+      ],
+      "IPv6": [
+        260.05,
+        252.967,
+        271.833,
+        251.353,
+        247.019
+      ]
+    },
+    "applovin.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1442.058,
+        507.553,
+        1506.465,
+        735.39,
+        603.293
+      ],
+      "IPv6": [
+        380.438,
+        1105.265,
+        424.861,
+        468.808,
+        398.783
+      ]
+    },
+    "auth0.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        239.176,
+        264.674,
+        376.983,
+        423.168,
+        364.917
+      ],
+      "IPv6": [
+        929.825,
+        479.534,
+        223.596,
+        204.929,
+        320.463
+      ]
+    },
+    "avast.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1454.556,
+        1043.302,
+        1518.081,
+        509.871,
+        762.59
+      ],
+      "IPv6": [
+        470.553,
+        1412.128,
+        497.131,
+        1605.539,
+        840.676
+      ]
+    },
+    "bilibili.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        121.35,
+        111.534,
+        106.515,
+        107.214,
+        112.879
+      ],
+      "IPv6": [
+        325.378,
+        208.991,
+        206.703,
+        569.825,
+        222.745
+      ]
+    },
+    "bing.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        166.131,
+        263.969,
+        218.24,
+        187.361,
+        255.213
+      ],
+      "IPv6": [
+        133.135,
+        148.003,
+        140.258,
+        138.479,
+        151.09
+      ]
+    },
+    "box.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        901.66,
+        250.292,
+        215.584,
+        207.18,
+        684.291
+      ],
+      "IPv6": [
+        529.753,
+        126.762,
+        131.87,
+        138.724,
+        142.834
+      ]
+    },
+    "branch.io": {
+      "round_number": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        639.031,
+        271.471,
+        311.969,
+        706.154
+      ],
+      "IPv6": [
+        1096.394,
+        652.798,
+        231.297,
+        640.944
+      ]
+    },
+    "ca.gov": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        185.33,
+        1009.415,
+        298.146,
+        354.85,
+        500.394
+      ],
+      "IPv6": [
+        206.343,
+        466.54,
+        192.138,
+        438.308,
+        147.93
+      ]
+    },
+    "calendly.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        900.372,
+        737.081,
+        219.721,
+        195.436,
+        661.658
+      ],
+      "IPv6": [
+        534.18,
+        153.527,
+        193.713,
+        584.39,
+        173.426
+      ]
+    },
+    "canva.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        949.709,
+        190.384,
+        163.962,
+        158.494,
+        352.346
+      ],
+      "IPv6": [
+        144.929,
+        149.257,
+        149.419,
+        166.495,
+        133.905
+      ]
+    },
+    "centinel-analytica.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        680.572,
+        200.748,
+        211.779,
+        170.44,
+        163.238
+      ],
+      "IPv6": [
+        232.159,
+        275.74,
+        251.497,
+        237.938,
+        250.363
+      ]
+    },
+    "chatgpt.site": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        568.948,
+        187.698,
+        171.681,
+        203.549,
+        327.197
+      ],
+      "IPv6": [
+        131.203,
+        134.424,
+        143.778,
+        158.265,
+        405.906
+      ]
+    },
+    "checkpoint.com": {
+      "round_number": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        481.584,
+        1151.694,
+        440.786,
+        1492.432
+      ],
+      "IPv6": [
+        1622.532,
+        429.124,
+        1696.833,
+        387.354
+      ]
+    },
+    "chess.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        180.132,
+        249.179,
+        306.936,
+        193.423,
+        253.78
+      ],
+      "IPv6": [
+        478.544,
+        684.839,
+        136.047,
+        132.491,
+        141.108
+      ]
+    },
+    "claude.ai": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        972.654,
+        271.17,
+        620.369,
+        288.26,
+        429.544
+      ],
+      "IPv6": [
+        128.553,
+        154.835,
+        146.436,
+        154.978,
+        131.266
+      ]
+    },
+    "cloud.microsoft": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        739.884,
+        709.747,
+        724.687,
+        1119.875,
+        936.528
+      ],
+      "IPv6": [
+        1034.71,
+        511.707,
+        500.555,
+        683.158,
+        686.807
+      ]
+    },
+    "cloudflare.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        143.078,
+        257.763,
+        142.422,
+        526.463,
+        305.339
+      ],
+      "IPv6": [
+        451.991,
+        144.085,
+        136.82,
+        147.723,
+        141.129
+      ]
+    },
+    "cloudflare.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        191.769,
+        718.245,
+        246.797,
+        625.376,
+        335.982
+      ],
+      "IPv6": [
+        635.831,
+        167.314,
+        618.85,
+        160.418,
+        868.373
+      ]
+    },
+    "cloudflareinsights.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        176.794,
+        193.465,
+        240.528,
+        177.856,
+        355.048
+      ],
+      "IPv6": [
+        483.217,
+        139.385,
+        149.528,
+        151.608,
+        145.918
+      ]
+    },
+    "cloudns.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1164.684,
+        760.251,
+        760.085,
+        1125.915,
+        853.709
+      ],
+      "IPv6": [
+        768.492,
+        750.949,
+        754.229,
+        764.582,
+        741.822
+      ]
+    },
+    "cnbc.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        543.984,
+        574.191,
+        622.841,
+        626.77,
+        721.428
+      ],
+      "IPv6": [
+        1409.463,
+        719.294,
+        740.799,
+        718.6,
+        733.059
+      ]
+    },
+    "cnet.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        826.003,
+        175.318,
+        230.432,
+        561.101,
+        298.351
+      ],
+      "IPv6": [
+        152.644,
+        159.72,
+        138.832,
+        311.573,
+        141.266
+      ]
+    },
+    "cnn.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        180.188,
+        206.364,
+        138.149,
+        235.207,
+        289.864
+      ],
+      "IPv6": [
+        756.801,
+        291.418,
+        300.837,
+        305.998,
+        598.054
+      ]
+    },
+    "comcast.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1639.522,
+        1144.542,
+        1076.475,
+        1080.777,
+        1541.363
+      ],
+      "IPv6": [
+        993.845,
+        993.596,
+        957.518,
+        978.329,
+        964.546
+      ]
+    },
+    "comcast.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1472.795,
+        971.385,
+        1041.399,
+        947.914,
+        1142.326
+      ],
+      "IPv6": [
+        958.979,
+        966.086,
+        1278.884,
+        973.459,
+        957.13
+      ]
+    },
+    "cookielaw.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        566.893,
+        191.76,
+        266.082,
+        155.408,
+        342.973
+      ],
+      "IPv6": [
+        479.303,
+        148.499,
+        415.829,
+        434.854,
+        136.983
+      ]
+    },
+    "creativecommons.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        196.426,
+        188.127,
+        155.436,
+        173.073,
+        266.81
+      ],
+      "IPv6": [
+        487.602,
+        162.241,
+        147.84,
+        151.225,
+        140.877
+      ]
+    },
+    "criteo.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        632.276,
+        584.583,
+        565.027,
+        818.332,
+        713.227
+      ],
+      "IPv6": [
+        1288.887,
+        577.007,
+        300.349,
+        316.76,
+        310.721
+      ]
+    },
+    "curseforge.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        255.118,
+        221.063,
+        228.598,
+        180.912,
+        205.331
+      ],
+      "IPv6": [
+        192.994,
+        142.983,
+        138.852,
+        157.577,
+        132.729
+      ]
+    },
+    "dailymail.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        177.103,
+        244.884,
+        239.623,
+        442.849,
+        689.222
+      ],
+      "IPv6": [
+        180.555,
+        130.268,
+        132.063,
+        463.408,
+        129.255
+      ]
+    },
+    "ddnss.de": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1527.467,
+        763.77,
+        1218.857,
+        843.583,
+        1025.926
+      ],
+      "IPv6": [
+        1013.892,
+        910.642,
+        889.188,
+        889.497,
+        881.229
+      ]
+    },
+    "debian.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        926.368,
+        149.809,
+        244.818,
+        164.1,
+        346.97
+      ],
+      "IPv6": [
+        281.237,
+        311.765,
+        286.757,
+        305.338,
+        284.501
+      ]
+    },
+    "deepl.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        155.072,
+        211.245,
+        184.66,
+        250.406,
+        276.842
+      ],
+      "IPv6": [
+        814.89,
+        136.919,
+        135.459,
+        135.254,
+        167.929
+      ]
+    },
+    "digitalocean.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        578.203,
+        237.103,
+        272.527,
+        323.944,
+        349.981
+      ],
+      "IPv6": [
+        167.153,
+        154.427,
+        163.565,
+        159.332,
+        138.556
+      ]
+    },
+    "digitaloceanspaces.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        164.248,
+        442.379,
+        384.162,
+        246.931,
+        220.715
+      ],
+      "IPv6": [
+        455.259,
+        166.077,
+        268.601,
+        151.54,
+        162.007
+      ]
+    },
+    "disneyplus.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1111.578,
+        903.066,
+        645.643,
+        663.39,
+        728.057
+      ],
+      "IPv6": [
+        347.532,
+        453.536,
+        334.129,
+        343.744,
+        655.921
+      ]
+    },
+    "doi.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        191.086,
+        187.017,
+        206.306,
+        172.827,
+        238.699
+      ],
+      "IPv6": [
+        471.641,
+        141.271,
+        152.049,
+        489.294,
+        141.155
+      ]
+    },
+    "dreamhost.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        618.927,
+        651.949,
+        650.642,
+        676.502,
+        700.433
+      ],
+      "IPv6": [
+        637.494,
+        1393.524,
+        793.333,
+        540.416,
+        541.717
+      ]
+    },
+    "dropcatch.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        490.073,
+        177.429,
+        259.765,
+        205.676,
+        315.373
+      ],
+      "IPv6": [
+        131.188,
+        143.146,
+        130.952,
+        149.869,
+        135.423
+      ]
+    },
+    "dzen.ru": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1868.234,
+        1666.513,
+        766.356,
+        1557.49,
+        731.915
+      ],
+      "IPv6": [
+        1391.929,
+        798.215,
+        1119.72,
+        801.582,
+        798.78
+      ]
+    },
+    "ea.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        861.117,
+        179.202,
+        847.755,
+        769.798,
+        444.409
+      ],
+      "IPv6": [
+        161.123,
+        479.843,
+        248.375,
+        170.623,
+        172.082
+      ]
+    },
+    "ecosia.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        260.207,
+        199.713,
+        255.468,
+        295.785,
+        203.13
+      ],
+      "IPv6": [
+        556.913,
+        149.764,
+        140.248,
+        132.864,
+        143.633
+      ]
+    },
+    "epa.gov": {
+      "round_number": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "IPv4": [
+        1188.151,
+        878.606,
+        856.326,
+        788.611
+      ],
+      "IPv6": [
+        1125.661,
+        797.675,
+        796.086,
+        844.855
+      ]
+    },
+    "espn.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        638.91,
+        588.401,
+        333.673,
+        595.432,
+        762.586
+      ],
+      "IPv6": [
+        225.113,
+        1015.687,
+        219.422,
+        648.572,
+        669.165
+      ]
+    },
+    "europa.eu": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        881.209,
+        910.076,
+        833.514,
+        837.586,
+        1016.52
+      ],
+      "IPv6": [
+        1145.248,
+        632.723,
+        679.212,
+        631.597,
+        648.173
+      ]
+    },
+    "example.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        168.421,
+        186.154,
+        139.181,
+        157.051,
+        286.914
+      ],
+      "IPv6": [
+        585.78,
+        176.768,
+        131.755,
+        138.905,
+        143.242
+      ]
+    },
+    "expireddomains.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1001.976,
+        645.956,
+        734.107,
+        598.905,
+        1106.231
+      ],
+      "IPv6": [
+        566.008,
+        588.248,
+        585.849,
+        578.692,
+        600.11
+      ]
+    },
+    "fast.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        461.937,
+        277.604,
+        368.521,
+        493.284,
+        429.096
+      ],
+      "IPv6": [
+        203.606,
+        179.119,
+        247.342,
+        181.326,
+        175.009
+      ]
+    },
+    "fastly.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        788.236,
+        300.621,
+        211.364,
+        616.851,
+        341.632
+      ],
+      "IPv6": [
+        379.455,
+        380.748,
+        369.437,
+        380.159,
+        368.986
+      ]
+    },
+    "fb.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1351.866,
+        832.248,
+        911.795,
+        813.238,
+        906.948
+      ],
+      "IPv6": [
+        826.613,
+        800.845,
+        871.554,
+        827.742,
+        798.151
+      ]
+    },
+    "fbcdn.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        791.794,
+        821.15,
+        760.048,
+        819.126,
+        855.916
+      ],
+      "IPv6": [
+        1229.867,
+        842.842,
+        811.383,
+        841.77,
+        831.324
+      ]
+    },
+    "fda.gov": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1355.743,
+        889.048,
+        309.233,
+        321.648,
+        959.222
+      ],
+      "IPv6": [
+        179.614,
+        189.702,
+        171.778,
+        179.054,
+        170.694
+      ]
+    },
+    "firefox-portal-detection.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        168.499,
+        138.288,
+        188.401,
+        156.122,
+        271.628
+      ],
+      "IPv6": [
+        284.595,
+        309.961,
+        284.366,
+        303.012,
+        277.918
+      ]
+    },
+    "firefox.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        368.684,
+        588.271,
+        703.828,
+        907.061,
+        997.766
+      ],
+      "IPv6": [
+        327.23,
+        335.603,
+        601.38,
+        366.376,
+        318.571
+      ]
+    },
+    "flightradar24.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        242.753,
+        206.315,
+        231.011,
+        262.512,
+        171.399
+      ],
+      "IPv6": [
+        560.753,
+        145.336,
+        141.987,
+        132.79,
+        151.398
+      ]
+    },
+    "gandi.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1315.819,
+        803.38,
+        848.355,
+        784.098,
+        1724.711
+      ],
+      "IPv6": [
+        1687.431,
+        691.267,
+        713.257,
+        700.898,
+        705.367
+      ]
+    },
+    "gitlab.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        607.533,
+        397.211,
+        494.908,
+        458.356,
+        519.326
+      ],
+      "IPv6": [
+        386.556,
+        407.184,
+        445.471,
+        399.164,
+        390.847
+      ]
+    },
+    "globalsign.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        390.783,
+        378.325,
+        492.71,
+        451.796,
+        911.131
+      ],
+      "IPv6": [
+        598.302,
+        355.2,
+        233.746,
+        471.692,
+        372.265
+      ]
+    },
+    "gnu.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        769.423,
+        840.348,
+        798.321,
+        851.795,
+        848.167
+      ],
+      "IPv6": [
+        1633.443,
+        713.783,
+        725.347,
+        702.323,
+        719.686
+      ]
+    },
+    "hubspot.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        162.84,
+        189.377,
+        197.044,
+        154.752,
+        278.03
+      ],
+      "IPv6": [
+        464.889,
+        129.244,
+        138.529,
+        140.607,
+        136.582
+      ]
+    },
+    "hugedomains.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        163.98,
+        215.521,
+        208.244,
+        250.356,
+        298.995
+      ],
+      "IPv6": [
+        1047.034,
+        133.269,
+        133.558,
+        148.164,
+        150.76
+      ]
+    },
+    "ibm.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        149.718,
+        162.366,
+        289.726,
+        181.808,
+        247.879
+      ],
+      "IPv6": [
+        437.792,
+        153.998,
+        213.9,
+        146.934,
+        136.285
+      ]
+    },
+    "icanhazip.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        143.101,
+        188.64,
+        184.378,
+        148.864,
+        280.286
+      ],
+      "IPv6": [
+        464.377,
+        141.056,
+        138.12,
+        164.637,
+        140.88
+      ]
+    },
+    "icloud.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        149.464,
+        157.393,
+        143.33,
+        136.123,
+        128.976
+      ],
+      "IPv6": [
+        232.658,
+        246.751,
+        237.297,
+        237.323,
+        266.923
+      ]
+    },
+    "ietf.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        143.206,
+        192.234,
+        221.06,
+        216.364,
+        336.805
+      ],
+      "IPv6": [
+        494.68,
+        134.425,
+        148.809,
+        142.0,
+        147.754
+      ]
+    },
+    "ikea.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        554.745,
+        200.087,
+        239.619,
+        225.163,
+        273.698
+      ],
+      "IPv6": [
+        152.702,
+        138.319,
+        133.723,
+        179.765,
+        129.628
+      ]
+    },
+    "iso.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        207.053,
+        217.267,
+        212.482,
+        236.078,
+        262.673
+      ],
+      "IPv6": [
+        165.553,
+        133.376,
+        140.477,
+        178.501,
+        138.691
+      ]
+    },
+    "jquery.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        637.77,
+        226.926,
+        278.225,
+        274.755,
+        337.45
+      ],
+      "IPv6": [
+        155.721,
+        160.548,
+        142.852,
+        144.012,
+        142.509
+      ]
+    },
+    "kick.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1687.398,
+        238.019,
+        827.911,
+        222.559,
+        932.448
+      ],
+      "IPv6": [
+        399.626,
+        783.899,
+        149.393,
+        934.415,
+        146.969
+      ]
+    },
+    "kleinanzeigen.de": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        671.111,
+        326.869,
+        313.429,
+        405.92,
+        440.22
+      ],
+      "IPv6": [
+        138.098,
+        154.575,
+        256.811,
+        291.938,
+        472.088
+      ]
+    },
+    "launchpad.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1460.981,
+        589.269,
+        665.238,
+        608.763,
+        784.598
+      ],
+      "IPv6": [
+        663.202,
+        686.577,
+        947.765,
+        716.063,
+        676.277
+      ]
+    },
+    "lencr.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        221.105,
+        300.623,
+        307.863,
+        271.088,
+        349.005
+      ],
+      "IPv6": [
+        935.853,
+        350.726,
+        364.07,
+        367.547,
+        359.135
+      ]
+    },
+    "lijit.com": {
+      "round_number": [
+        1,
+        2,
+        5
+      ],
+      "IPv4": [
+        576.679,
+        1167.994,
+        817.088
+      ],
+      "IPv6": [
+        620.632,
+        667.595,
+        628.092
+      ]
+    },
+    "linkedin.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        752.633,
+        779.867,
+        763.964,
+        869.142,
+        750.655
+      ],
+      "IPv6": [
+        707.591,
+        242.181,
+        211.66,
+        245.333,
+        246.414
+      ]
+    },
+    "live-video.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1148.279,
+        557.761,
+        895.443,
+        567.758,
+        1010.33
+      ],
+      "IPv6": [
+        658.618,
+        661.42,
+        646.913,
+        216.471,
+        633.918
+      ]
+    },
+    "loc.gov": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        659.506,
+        215.078,
+        209.447,
+        206.996,
+        303.111
+      ],
+      "IPv6": [
+        169.229,
+        151.764,
+        419.968,
+        154.849,
+        149.508
+      ]
+    },
+    "mail.ru": {
+      "round_number": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        2344.518,
+        1910.314,
+        1843.068,
+        1494.374
+      ],
+      "IPv6": [
+        1048.679,
+        1055.447,
+        1144.075,
+        1088.664
+      ]
+    },
+    "mdpi.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        535.704,
+        463.906,
+        526.283,
+        525.174,
+        584.487
+      ],
+      "IPv6": [
+        402.762,
+        377.17,
+        696.733,
+        402.868,
+        378.014
+      ]
+    },
+    "mega.co.nz": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        790.378,
+        804.333,
+        906.111,
+        768.768,
+        964.199
+      ],
+      "IPv6": [
+        1302.71,
+        690.714,
+        687.906,
+        695.981,
+        688.426
+      ]
+    },
+    "merriam-webster.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        633.863,
+        694.484,
+        774.76,
+        719.276,
+        761.908
+      ],
+      "IPv6": [
+        478.632,
+        1287.452,
+        592.662,
+        910.98,
+        1204.308
+      ]
+    },
+    "microsoft.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        368.959,
+        225.331,
+        205.778,
+        239.888,
+        331.317
+      ],
+      "IPv6": [
+        165.009,
+        202.376,
+        201.307,
+        206.054,
+        171.71
+      ]
+    },
+    "mit.edu": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        220.733,
+        196.882,
+        239.36,
+        202.484,
+        399.877
+      ],
+      "IPv6": [
+        171.942,
+        184.675,
+        207.122,
+        192.635,
+        180.171
+      ]
+    },
+    "mobile.de": {
+      "round_number": [
+        2,
+        4
+      ],
+      "IPv4": [
+        594.27,
+        3496.536
+      ],
+      "IPv6": [
+        1046.193,
+        225.939
+      ]
+    },
+    "mozilla.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1377.148,
+        663.108,
+        686.998,
+        640.43,
+        766.038
+      ],
+      "IPv6": [
+        540.228,
+        361.736,
+        316.543,
+        382.126,
+        320.943
+      ]
+    },
+    "mozilla.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1044.967,
+        347.931,
+        935.895,
+        386.204,
+        373.167
+      ],
+      "IPv6": [
+        322.644,
+        411.812,
+        311.815,
+        355.133,
+        310.903
+      ]
+    },
+    "mzstatic.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        414.553,
+        732.116,
+        593.724,
+        146.881,
+        600.398
+      ],
+      "IPv6": [
+        246.272,
+        240.65,
+        240.228,
+        252.377,
+        234.858
+      ]
+    },
+    "nasa.gov": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        802.182,
+        173.42,
+        207.931,
+        172.824,
+        307.683
+      ],
+      "IPv6": [
+        124.208,
+        360.631,
+        125.255,
+        649.901,
+        122.701
+      ]
+    },
+    "netcraze.io": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        2860.434,
+        1378.274,
+        771.548,
+        3156.526,
+        3194.334
+      ],
+      "IPv6": [
+        1732.814,
+        818.948,
+        809.333,
+        1012.228,
+        788.11
+      ]
+    },
+    "netflix.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        675.774,
+        652.616,
+        792.43,
+        1082.61,
+        816.538
+      ],
+      "IPv6": [
+        1178.073,
+        760.831,
+        706.414,
+        742.77,
+        553.967
+      ]
+    },
+    "netlify.app": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        745.842,
+        299.395,
+        405.379,
+        333.411,
+        381.801
+      ],
+      "IPv6": [
+        425.893,
+        357.692,
+        356.351,
+        348.251,
+        374.066
+      ]
+    },
+    "nginx.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1362.383,
+        781.978,
+        801.15,
+        774.738,
+        903.112
+      ],
+      "IPv6": [
+        971.844,
+        970.825,
+        1281.58,
+        985.659,
+        949.511
+      ]
+    },
+    "nist.gov": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1661.503,
+        710.884,
+        761.332,
+        703.719,
+        856.633
+      ],
+      "IPv6": [
+        669.189,
+        700.235,
+        670.298,
+        762.398,
+        678.802
+      ]
+    },
+    "ntp.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1125.639,
+        1004.524,
+        951.036,
+        896.084,
+        1089.646
+      ],
+      "IPv6": [
+        1624.594,
+        969.513,
+        888.866,
+        873.369,
+        926.976
+      ]
+    },
+    "odoo.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1941.3,
+        848.029,
+        902.194,
+        867.547,
+        771.447
+      ],
+      "IPv6": [
+        820.152,
+        832.609,
+        818.078,
+        818.414,
+        815.113
+      ]
+    },
+    "office.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        228.003,
+        301.143,
+        266.783,
+        315.797,
+        332.622
+      ],
+      "IPv6": [
+        222.126,
+        234.38,
+        230.805,
+        229.234,
+        213.556
+      ]
+    },
+    "onetrust.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        202.605,
+        522.267,
+        229.876,
+        256.887,
+        272.605
+      ],
+      "IPv6": [
+        490.808,
+        415.371,
+        149.128,
+        495.419,
+        174.752
+      ]
+    },
+    "pages.dev": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        521.773,
+        173.317,
+        204.659,
+        132.45,
+        184.926
+      ],
+      "IPv6": [
+        135.343,
+        157.208,
+        136.177,
+        144.762,
+        407.31
+      ]
+    },
+    "paramountplus.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        802.16,
+        769.622,
+        820.361,
+        747.505,
+        754.251
+      ],
+      "IPv6": [
+        1514.067,
+        697.534,
+        1005.775,
+        716.711,
+        767.916
+      ]
+    },
+    "parklogic.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        984.631,
+        985.784,
+        1076.718,
+        926.906,
+        1039.226
+      ],
+      "IPv6": [
+        864.928,
+        874.766,
+        862.236,
+        857.508,
+        855.328
+      ]
+    },
+    "people.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1428.665,
+        617.738,
+        664.107,
+        652.612,
+        562.872
+      ],
+      "IPv6": [
+        505.654,
+        512.606,
+        479.728,
+        494.961,
+        478.976
+      ]
+    },
+    "pexels.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        598.98,
+        221.928,
+        254.769,
+        512.907,
+        276.581
+      ],
+      "IPv6": [
+        146.855,
+        143.905,
+        142.467,
+        153.148,
+        165.37
+      ]
+    },
+    "php.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        769.028,
+        743.357,
+        696.556,
+        759.809,
+        795.177
+      ],
+      "IPv6": [
+        1451.542,
+        655.679,
+        671.828,
+        668.656,
+        677.302
+      ]
+    },
+    "plesk.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1199.569,
+        759.565,
+        774.091,
+        776.658,
+        945.839
+      ],
+      "IPv6": [
+        726.88,
+        742.916,
+        727.331,
+        744.477,
+        707.947
+      ]
+    },
+    "poki.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1070.595,
+        208.359,
+        269.226,
+        175.089,
+        205.028
+      ],
+      "IPv6": [
+        158.991,
+        158.76,
+        139.898,
+        146.081,
+        178.149
+      ]
+    },
+    "porkbun.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        939.68,
+        892.127,
+        1229.544,
+        1201.291,
+        869.068
+      ],
+      "IPv6": [
+        1876.027,
+        813.726,
+        1033.319,
+        816.103,
+        1132.997
+      ]
+    },
+    "prnewswire.com": {
+      "round_number": [
+        1,
+        2,
+        5
+      ],
+      "IPv4": [
+        734.346,
+        465.84,
+        554.942
+      ],
+      "IPv6": [
+        384.961,
+        386.955,
+        452.064
+      ]
+    },
+    "publicnode.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        856.314,
+        459.359,
+        425.825,
+        499.428,
+        889.316
+      ],
+      "IPv6": [
+        1130.54,
+        746.34,
+        468.646,
+        386.54,
+        405.969
+      ]
+    },
+    "python.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        138.636,
+        190.461,
+        232.689,
+        234.83,
+        311.669
+      ],
+      "IPv6": [
+        498.701,
+        281.282,
+        398.178,
+        290.102,
+        303.439
+      ]
+    },
+    "readthedocs.io": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        238.828,
+        432.191,
+        291.129,
+        517.198,
+        196.306
+      ],
+      "IPv6": [
+        812.068,
+        150.205,
+        352.298,
+        144.414,
+        667.292
+      ]
+    },
+    "researchgate.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        137.96,
+        181.052,
+        460.491,
+        562.368,
+        343.325
+      ],
+      "IPv6": [
+        429.474,
+        143.33,
+        137.382,
+        144.617,
+        143.626
+      ]
+    },
+    "reverse.it": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        333.284,
+        733.577,
+        771.451,
+        328.572,
+        934.577
+      ],
+      "IPv6": [
+        906.021,
+        171.844,
+        170.947,
+        238.782,
+        204.104
+      ]
+    },
+    "rfc-editor.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        363.992,
+        210.708,
+        228.328,
+        222.071,
+        572.123
+      ],
+      "IPv6": [
+        543.015,
+        142.075,
+        167.282,
+        141.689,
+        138.336
+      ]
+    },
+    "rubiconproject.com": {
+      "round_number": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "IPv4": [
+        611.786,
+        666.745,
+        382.07,
+        1320.087
+      ],
+      "IPv6": [
+        650.629,
+        652.757,
+        254.523,
+        255.876
+      ]
+    },
+    "sedo.com": {
+      "round_number": [
+        2,
+        3,
+        4
+      ],
+      "IPv4": [
+        826.557,
+        921.018,
+        867.52
+      ],
+      "IPv6": [
+        2392.588,
+        1047.537,
+        1404.555
+      ]
+    },
+    "selectel.ru": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1090.69,
+        1106.07,
+        1105.023,
+        1180.552,
+        2751.593
+      ],
+      "IPv6": [
+        1019.226,
+        1046.451,
+        1057.042,
+        1107.016,
+        1008.513
+      ]
+    },
+    "seznam.cz": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        706.661,
+        1114.45,
+        868.513,
+        784.235,
+        813.082
+      ],
+      "IPv6": [
+        1375.241,
+        682.805,
+        696.081,
+        680.184,
+        945.348
+      ]
+    },
+    "skype.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1229.136,
+        833.127,
+        554.378,
+        760.405,
+        867.734
+      ],
+      "IPv6": [
+        696.927,
+        627.059,
+        692.214,
+        687.41,
+        730.484
+      ]
+    },
+    "smilewanted.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1089.979,
+        1119.763,
+        1063.274,
+        1069.782,
+        1037.515
+      ],
+      "IPv6": [
+        1459.101,
+        977.205,
+        1009.676,
+        1000.22,
+        1054.118
+      ]
+    },
+    "sophos.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        173.841,
+        298.223,
+        374.683,
+        756.897,
+        277.158
+      ],
+      "IPv6": [
+        1007.599,
+        147.018,
+        178.044,
+        194.03,
+        149.445
+      ]
+    },
+    "sourceforge.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        821.655,
+        365.225,
+        375.61,
+        363.257,
+        470.419
+      ],
+      "IPv6": [
+        1020.111,
+        502.584,
+        380.911,
+        400.97,
+        454.608
+      ]
+    },
+    "spamhaus.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        567.027,
+        666.572,
+        679.226,
+        620.16,
+        664.672
+      ],
+      "IPv6": [
+        1516.859,
+        720.199,
+        759.16,
+        721.68,
+        1016.339
+      ]
+    },
+    "speedtest.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        252.309,
+        166.515,
+        516.719,
+        182.674,
+        312.714
+      ],
+      "IPv6": [
+        284.519,
+        293.754,
+        284.768,
+        291.354,
+        282.124
+      ]
+    },
+    "spotify.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        533.564,
+        658.238,
+        185.229,
+        597.513,
+        659.024
+      ],
+      "IPv6": [
+        141.191,
+        153.104,
+        146.882,
+        153.921,
+        143.613
+      ]
+    },
+    "stanford.edu": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1062.588,
+        741.678,
+        749.692,
+        735.769,
+        747.212
+      ],
+      "IPv6": [
+        632.407,
+        759.124,
+        722.84,
+        637.348,
+        630.486
+      ]
+    },
+    "tailscale.com": {
+      "round_number": [
+        4
+      ],
+      "IPv4": [
+        904.935
+      ],
+      "IPv6": [
+        371.49
+      ]
+    },
+    "taobao.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        109.783,
+        43.621,
+        41.326,
+        129.818,
+        124.161
+      ],
+      "IPv6": [
+        531.19,
+        50.723,
+        59.248,
+        67.844,
+        51.954
+      ]
+    },
+    "teamviewer.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        680.904,
+        977.274,
+        727.833,
+        713.453,
+        791.106
+      ],
+      "IPv6": [
+        1193.115,
+        697.956,
+        715.952,
+        714.311,
+        706.481
+      ]
+    },
+    "techcrunch.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        656.675,
+        223.841,
+        242.127,
+        274.683,
+        241.809
+      ],
+      "IPv6": [
+        266.294,
+        554.919,
+        247.012,
+        318.924,
+        545.454
+      ]
+    },
+    "telefonica.de": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        712.017,
+        707.44,
+        1013.445,
+        716.861,
+        820.097
+      ],
+      "IPv6": [
+        1038.626,
+        672.958,
+        656.559,
+        672.553,
+        964.065
+      ]
+    },
+    "telekom.de": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        609.818,
+        589.434,
+        1213.848,
+        621.755,
+        720.509
+      ],
+      "IPv6": [
+        2781.238,
+        725.626,
+        1076.221,
+        743.962,
+        735.478
+      ]
+    },
+    "threema.ch": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        754.931,
+        734.978,
+        796.363,
+        742.489,
+        696.506
+      ],
+      "IPv6": [
+        1444.752,
+        638.752,
+        659.185,
+        685.138,
+        704.086
+      ]
+    },
+    "tinyurl.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        362.167,
+        362.85,
+        871.96,
+        359.971,
+        531.695
+      ],
+      "IPv6": [
+        652.385,
+        337.547,
+        344.623,
+        635.95,
+        622.825
+      ]
+    },
+    "tp-link.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "IPv4": [
+        494.571,
+        630.101,
+        491.229,
+        520.888
+      ],
+      "IPv6": [
+        728.329,
+        890.11,
+        437.111,
+        826.508
+      ]
+    },
+    "ubuntu.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        661.814,
+        753.493,
+        813.24,
+        643.36,
+        714.642
+      ],
+      "IPv6": [
+        1464.133,
+        689.634,
+        748.172,
+        673.296,
+        686.592
+      ]
+    },
+    "ui.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "IPv4": [
+        653.466,
+        645.387,
+        619.384,
+        626.185
+      ],
+      "IPv6": [
+        646.503,
+        1219.22,
+        659.901,
+        668.622
+      ]
+    },
+    "unpkg.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        643.537,
+        243.547,
+        581.879,
+        251.151,
+        309.528
+      ],
+      "IPv6": [
+        342.537,
+        166.703,
+        221.973,
+        244.796,
+        159.488
+      ]
+    },
+    "uol.com.br": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1535.048,
+        1551.476,
+        1509.644,
+        1580.126,
+        1618.702
+      ],
+      "IPv6": [
+        2976.035,
+        1430.574,
+        1399.858,
+        1439.213,
+        1418.798
+      ]
+    },
+    "verisign.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        645.428,
+        204.249,
+        244.802,
+        234.999,
+        320.469
+      ],
+      "IPv6": [
+        156.801,
+        139.396,
+        142.829,
+        637.567,
+        137.486
+      ]
+    },
+    "visualstudio.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        404.032,
+        235.204,
+        853.738,
+        240.147,
+        390.575
+      ],
+      "IPv6": [
+        416.041,
+        234.928,
+        227.419,
+        260.405,
+        481.068
+      ]
+    },
+    "w3.org": {
+      "round_number": [
+        1,
+        3,
+        4
+      ],
+      "IPv4": [
+        829.106,
+        216.533,
+        459.75
+      ],
+      "IPv6": [
+        146.411,
+        138.088,
+        144.882
+      ]
+    },
+    "wa.me": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1029.76,
+        655.73,
+        602.276,
+        598.856,
+        765.226
+      ],
+      "IPv6": [
+        633.792,
+        644.316,
+        697.229,
+        640.86,
+        626.845
+      ]
+    },
+    "weather.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        196.016,
+        368.635,
+        249.329,
+        330.07,
+        424.147
+      ],
+      "IPv6": [
+        145.113,
+        199.319,
+        194.82,
+        210.016,
+        221.773
+      ]
+    },
+    "webex.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        714.293,
+        720.715,
+        689.194,
+        694.807,
+        963.121
+      ],
+      "IPv6": [
+        1694.608,
+        921.253,
+        928.708,
+        936.346,
+        951.102
+      ]
+    },
+    "weibo.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        29.355,
+        42.682,
+        37.054,
+        50.315,
+        33.682
+      ],
+      "IPv6": [
+        85.493,
+        294.612,
+        37.989,
+        33.813,
+        34.345
+      ]
+    },
+    "wildberries.ru": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        3538.307,
+        988.201,
+        726.475,
+        2766.359,
+        2538.782
+      ],
+      "IPv6": [
+        837.738,
+        1035.372,
+        793.898,
+        833.132,
+        773.122
+      ]
+    },
+    "wiley.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        175.969,
+        155.148,
+        256.85,
+        233.054,
+        325.308
+      ],
+      "IPv6": [
+        490.033,
+        143.899,
+        148.567,
+        165.284,
+        457.652
+      ]
+    },
+    "windows.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        746.305,
+        2863.054,
+        776.67,
+        537.589,
+        647.419
+      ],
+      "IPv6": [
+        815.797,
+        689.29,
+        966.357,
+        683.888,
+        728.883
+      ]
+    },
+    "wordpress.org": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1544.012,
+        756.79,
+        811.855,
+        739.167,
+        874.002
+      ],
+      "IPv6": [
+        709.863,
+        729.637,
+        707.863,
+        1034.911,
+        942.194
+      ]
+    },
+    "wpguardian.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1509.572,
+        1231.262,
+        1220.639,
+        629.891,
+        1322.592
+      ],
+      "IPv6": [
+        523.586,
+        1126.293,
+        1088.239,
+        1397.077,
+        1158.308
+      ]
+    },
+    "wpguardian.io": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1288.262,
+        380.985,
+        1027.026,
+        996.774,
+        1353.205
+      ],
+      "IPv6": [
+        928.919,
+        931.661,
+        358.146,
+        942.132,
+        950.409
+      ]
+    },
+    "www.gov.br": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1395.83,
+        1308.256,
+        1359.007,
+        1251.672,
+        1317.447
+      ],
+      "IPv6": [
+        1103.022,
+        1105.719,
+        1077.846,
+        1085.225,
+        1088.515
+      ]
+    },
+    "www.gov.uk": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        335.786,
+        525.074,
+        366.023,
+        291.933,
+        540.885
+      ],
+      "IPv6": [
+        283.879,
+        293.16,
+        284.3,
+        314.793,
+        281.831
+      ]
+    },
+    "wyzecam.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        257.994,
+        508.589,
+        266.378,
+        179.867,
+        196.928
+      ],
+      "IPv6": [
+        157.097,
+        138.422,
+        141.584,
+        152.792,
+        142.341
+      ]
+    },
+    "ya.ru": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1295.572,
+        982.036,
+        659.092,
+        755.004,
+        665.005
+      ],
+      "IPv6": [
+        814.904,
+        811.214,
+        780.904,
+        855.406,
+        1076.245
+      ]
+    },
+    "yahoo.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        665.252,
+        802.692,
+        641.506,
+        583.365,
+        692.117
+      ],
+      "IPv6": [
+        744.04,
+        537.226,
+        734.133,
+        538.44,
+        748.515
+      ]
+    },
+    "yandex.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1101.307,
+        2942.882,
+        1705.42,
+        689.877,
+        1526.788
+      ],
+      "IPv6": [
+        760.722,
+        1132.215,
+        754.979,
+        878.421,
+        804.445
+      ]
+    },
+    "yandex.net": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        3967.103,
+        1831.179,
+        942.826,
+        673.581,
+        1475.769
+      ],
+      "IPv6": [
+        1090.866,
+        737.531,
+        794.027,
+        734.641,
+        804.866
+      ]
+    },
+    "yandex.ru": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        1225.427,
+        952.403,
+        667.954,
+        1559.294,
+        664.985
+      ],
+      "IPv6": [
+        767.286,
+        759.698,
+        784.177,
+        811.644,
+        794.548
+      ]
+    },
+    "youku.com": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        86.634,
+        73.844,
+        70.064,
+        75.691,
+        61.105
+      ],
+      "IPv6": [
+        385.648,
+        76.717,
+        83.846,
+        69.439,
+        68.937
+      ]
+    },
+    "zoom.us": {
+      "round_number": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "IPv4": [
+        551.071,
+        187.017,
+        189.394,
+        168.363,
+        276.282
+      ],
+      "IPv6": [
+        134.468,
+        157.043,
+        135.862,
+        142.567,
+        137.844
+      ]
+    }
+  },
+  "ttfb_within_ms": {
+    "200": {
+      "IPv4": 129,
+      "IPv6": 250,
+      "both": 67
+    },
+    "500": {
+      "IPv4": 386,
+      "IPv6": 466,
+      "both": 346
+    },
+    "1000": {
+      "IPv4": 710,
+      "IPv6": 738,
+      "both": 663
+    }
+  },
+  "paired_metrics_ms": {
+    "dns_elapsed_ms": {
+      "ipv4_median": 40.17759999987902,
+      "ipv6_median": 40.92490000039106,
+      "difference_median": 0.23379999765893444,
+      "IPv4": {
+        "mean": 103.34150472730857,
+        "median": 40.17759999987902,
+        "p90": 301.4505199986162,
+        "p95": 429.06002000017844,
+        "std": 218.70175992759584,
+        "p05": 2.129479999348405,
+        "p25": 2.928200001406367,
+        "p75": 63.36040000132925
+      },
+      "IPv6": {
+        "mean": 102.70986412123779,
+        "median": 40.92490000039106,
+        "p90": 295.2118800014433,
+        "p95": 401.74429999970016,
+        "std": 202.7357941779763,
+        "p05": 2.1667599994543707,
+        "p25": 4.515099999480299,
+        "p75": 67.24279999980354
+      }
+    },
+    "tcp_connect_ms": {
+      "ipv4_median": 86.05600000000001,
+      "ipv6_median": 52.767999999999994,
+      "difference_median": -16.63599999999999,
+      "IPv4": {
+        "mean": 141.7896484848485,
+        "median": 86.05600000000001,
+        "p90": 260.7872,
+        "p95": 296.9507999999999,
+        "std": 148.0361782102919,
+        "p05": 38.9024,
+        "p25": 55.525999999999996,
+        "p75": 213.861
+      },
+      "IPv6": {
+        "mean": 117.7667575757576,
+        "median": 52.767999999999994,
+        "p90": 253.2514,
+        "p95": 279.59859999999946,
+        "std": 104.00286291078814,
+        "p05": 36.764399999999995,
+        "p25": 37.993,
+        "p75": 216.75799999999998
+      }
+    },
+    "tls_handshake_ms": {
+      "ipv4_median": 134.83900000000003,
+      "ipv6_median": 103.25,
+      "difference_median": -21.071999999999996,
+      "IPv4": {
+        "mean": 253.1381284848485,
+        "median": 134.83900000000003,
+        "p90": 520.6088,
+        "p95": 795.2754,
+        "std": 298.5243843843844,
+        "p05": 58.6844,
+        "p25": 85.03999999999999,
+        "p75": 284.9559999999999
+      },
+      "IPv6": {
+        "mean": 208.36497696969698,
+        "median": 103.25,
+        "p90": 486.1954,
+        "p95": 594.6769999999999,
+        "std": 228.51239103336314,
+        "p05": 51.89880000000001,
+        "p25": 61.61000000000001,
+        "p75": 266.71899999999994
+      }
+    },
+    "ttfb_ms": {
+      "ipv4_median": 554.745,
+      "ipv6_median": 405.906,
+      "difference_median": -63.858999999999924,
+      "IPv4": {
+        "mean": 610.8250133333332,
+        "median": 554.745,
+        "p90": 1117.6378000000002,
+        "p95": 1459.6959999999997,
+        "std": 481.8377674060842,
+        "p05": 148.2128,
+        "p25": 241.362,
+        "p75": 803.38
+      },
+      "IPv6": {
+        "mean": 510.65059636363634,
+        "median": 405.906,
+        "p90": 1009.2108000000001,
+        "p95": 1155.6959999999995,
+        "std": 386.3129129858116,
+        "p05": 134.42419999999998,
+        "p25": 165.16500000000002,
+        "p75": 741.822
+      }
+    },
+    "request_total_ms": {
+      "ipv4_median": 567.823,
+      "ipv6_median": 429.20399999999995,
+      "difference_median": -67.876,
+      "IPv4": {
+        "mean": 663.09244,
+        "median": 567.823,
+        "p90": 1352.7482,
+        "p95": 1598.124799999999,
+        "std": 553.8965601862296,
+        "p05": 149.087,
+        "p25": 247.423,
+        "p75": 851.8820000000001
+      },
+      "IPv6": {
+        "mean": 555.9965551515152,
+        "median": 429.20399999999995,
+        "p90": 1094.3636000000001,
+        "p95": 1437.5145999999995,
+        "std": 450.90260431622596,
+        "p05": 134.4902,
+        "p25": 166.413,
+        "p75": 789.24
+      }
+    }
+  },
+  "paired_ttfb_difference_ms": {
+    "median": -63.858999999999924,
+    "p25": -203.95000000000002,
+    "p75": 56.206999999999994,
+    "ipv6_faster_count": 553,
+    "ipv4_faster_count": 272
+  },
+  "stability": {
+    "IPv4": {
+      "requested_every_round": 786,
+      "requested_some_rounds": 0,
+      "never_requested": 214,
+      "success_count_histogram": {
+        "5": 448,
+        "4": 23,
+        "0": 295,
+        "1": 5,
+        "3": 11,
+        "2": 4
+      },
+      "longest_failure_streak_histogram": {
+        "0": 448,
+        "1": 31,
+        "5": 295,
+        "3": 4,
+        "2": 8
+      },
+      "repeated_success_domains": 486,
+      "median_domain_std_ms": 207.6638764991859,
+      "median_domain_range_ms": 484.44000000000005
+    },
+    "IPv6": {
+      "requested_every_round": 342,
+      "requested_some_rounds": 5,
+      "never_requested": 653,
+      "success_count_histogram": {
+        "5": 171,
+        "2": 1,
+        "0": 163,
+        "4": 3,
+        "1": 1,
+        "3": 3
+      },
+      "longest_failure_streak_histogram": {
+        "0": 171,
+        "2": 2,
+        "5": 163,
+        "1": 5,
+        "3": 1
+      },
+      "repeated_success_domains": 178,
+      "median_domain_std_ms": 141.85750394402584,
+      "median_domain_range_ms": 324.0245
+    }
+  },
+  "common_stability": {
+    "IPv4": {
+      "requested_every_round": 342,
+      "requested_some_rounds": 0,
+      "never_requested": 0,
+      "success_count_histogram": {
+        "5": 166,
+        "0": 167,
+        "4": 4,
+        "2": 1,
+        "3": 3,
+        "1": 1
+      },
+      "longest_failure_streak_histogram": {
+        "0": 166,
+        "5": 167,
+        "1": 6,
+        "2": 2,
+        "3": 1
+      },
+      "repeated_success_domains": 174,
+      "median_domain_std_ms": 165.8451927581123,
+      "median_domain_range_ms": 399.76500000000004
+    },
+    "IPv6": {
+      "requested_every_round": 342,
+      "requested_some_rounds": 0,
+      "never_requested": 0,
+      "success_count_histogram": {
+        "5": 171,
+        "2": 1,
+        "0": 163,
+        "4": 3,
+        "1": 1,
+        "3": 3
+      },
+      "longest_failure_streak_histogram": {
+        "0": 171,
+        "2": 2,
+        "5": 163,
+        "1": 5,
+        "3": 1
+      },
+      "repeated_success_domains": 178,
+      "median_domain_std_ms": 141.85750394402584,
+      "median_domain_range_ms": 324.0245
+    }
+  },
+  "common_domain_matrix_ipv4_by_ipv6": {
+    "all": {
+      "all": 156,
+      "mixed": 6,
+      "none": 4
+    },
+    "mixed": {
+      "all": 7,
+      "mixed": 2,
+      "none": 0
+    },
+    "none": {
+      "all": 8,
+      "mixed": 0,
+      "none": 159
+    }
+  },
+  "persistent_one_sided_failures": [
+    {
+      "domain": "app-ads-services.com",
+      "protocol": "IPv4",
+      "stage": "TLS",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "g.page",
+      "protocol": "IPv4",
+      "stage": "TCP",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "googledomains.com",
+      "protocol": "IPv4",
+      "stage": "TLS",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "huawei.com",
+      "protocol": "IPv6",
+      "stage": "TCP",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "meta.com",
+      "protocol": "IPv4",
+      "stage": "TLS",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "myfritz.net",
+      "protocol": "IPv4",
+      "stage": "TCP",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "noaa.gov",
+      "protocol": "IPv6",
+      "stage": "TCP",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "pki.goog",
+      "protocol": "IPv4",
+      "stage": "TLS",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "share.google",
+      "protocol": "IPv4",
+      "stage": "TCP",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "state.gov",
+      "protocol": "IPv6",
+      "stage": "TCP",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "timeweb.ru",
+      "protocol": "IPv6",
+      "stage": "TCP",
+      "outcome": "timeout",
+      "rounds": 5
+    },
+    {
+      "domain": "wikimedia.org",
+      "protocol": "IPv4",
+      "stage": "TLS",
+      "outcome": "timeout",
+      "rounds": 5
+    }
+  ],
+  "common_success_by_round": {
+    "1": {
+      "IPv4": 171,
+      "IPv6": 175
+    },
+    "2": {
+      "IPv4": 171,
+      "IPv6": 178
+    },
+    "3": {
+      "IPv4": 171,
+      "IPv6": 176
+    },
+    "4": {
+      "IPv4": 172,
+      "IPv6": 176
+    },
+    "5": {
+      "IPv4": 173,
+      "IPv6": 174
+    }
+  },
+  "paired_all_rounds": {
+    "domains": 156,
+    "ipv6_faster_rounds_by_first": {
+      "IPv4": [
+        7,
+        9,
+        10,
+        17,
+        28,
+        0
+      ],
+      "IPv6": [
+        0,
+        5,
+        7,
+        13,
+        24,
+        36
+      ]
+    },
+    "choices_rounds_2_to_5": {
+      "first_round": {
+        "faster_by_round": [
+          83,
+          87,
+          79,
+          92
+        ],
+        "faster_count": 341,
+        "pairs": 624,
+        "mean_ttfb_ms": 490.8960112179487
+      },
+      "previous_round": {
+        "faster_by_round": [
+          83,
+          120,
+          108,
+          105
+        ],
+        "faster_count": 416,
+        "pairs": 624,
+        "mean_ttfb_ms": 484.5735128205128
+      },
+      "IPv4": {
+        "faster_by_round": [
+          44,
+          42,
+          56,
+          41
+        ],
+        "faster_count": 183,
+        "pairs": 624,
+        "mean_ttfb_ms": 560.5174006410257
+      },
+      "IPv6": {
+        "faster_by_round": [
+          112,
+          114,
+          100,
+          115
+        ],
+        "faster_count": 441,
+        "pairs": 624,
+        "mean_ttfb_ms": 457.51168429487177
+      }
+    },
+    "ipv6_faster_rounds": {
+      "4": 52,
+      "5": 36,
+      "2": 17,
+      "1": 14,
+      "3": 30,
+      "0": 7
+    },
+    "ipv6_lower_std": 87,
+    "median_domain_std_ms": {
+      "IPv4": 159.0117402691806,
+      "IPv6": 139.67971715208193
+    },
+    "median_domain_range_ms": {
+      "IPv4": 386.68199999999996,
+      "IPv6": 320.6585
+    }
+  },
+  "examples": [
+    {
+      "domain": "cloudflare.com",
+      "rank": 2,
+      "protocols": {
+        "IPv4": {
+          "outcomes": [
+            "success",
+            "success",
+            "success",
+            "success",
+            "success"
+          ],
+          "stage": [
+            "success",
+            "success",
+            "success",
+            "success",
+            "success"
+          ],
+          "http_status": [
+            301,
+            301,
+            301,
+            301,
+            301
+          ],
+          "ttfb_ms": [
+            143.078,
+            257.76300000000003,
+            142.422,
+            526.463,
+            305.33900000000006
+          ]
+        },
+        "IPv6": {
+          "outcomes": [
+            "success",
+            "success",
+            "success",
+            "success",
+            "success"
+          ],
+          "stage": [
+            "success",
+            "success",
+            "success",
+            "success",
+            "success"
+          ],
+          "http_status": [
+            301,
+            301,
+            301,
+            301,
+            301
+          ],
+          "ttfb_ms": [
+            451.991,
+            144.08499999999998,
+            136.82,
+            147.72299999999998,
+            141.129
+          ]
+        }
+      }
+    },
+    {
+      "domain": "huawei.com",
+      "rank": 488,
+      "protocols": {
+        "IPv4": {
+          "outcomes": [
+            "success",
+            "success",
+            "success",
+            "success",
+            "success"
+          ],
+          "stage": [
+            "success",
+            "success",
+            "success",
+            "success",
+            "success"
+          ],
+          "http_status": [
+            301,
+            301,
+            301,
+            301,
+            301
+          ],
+          "ttfb_ms": [
+            1450.3760000000002,
+            205.687,
+            172.528,
+            178.084,
+            170.15800000000002
+          ]
+        },
+        "IPv6": {
+          "outcomes": [
+            "timeout",
+            "timeout",
+            "timeout",
+            "timeout",
+            "timeout"
+          ],
+          "stage": [
+            "TCP",
+            "TCP",
+            "TCP",
+            "TCP",
+            "TCP"
+          ],
+          "http_status": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ttfb_ms": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "domain": "wikimedia.org",
+      "rank": 219,
+      "protocols": {
+        "IPv4": {
+          "outcomes": [
+            "timeout",
+            "timeout",
+            "timeout",
+            "timeout",
+            "timeout"
+          ],
+          "stage": [
+            "TLS",
+            "TLS",
+            "TLS",
+            "TLS",
+            "TLS"
+          ],
+          "http_status": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ttfb_ms": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "IPv6": {
+          "outcomes": [
+            "success",
+            "success",
+            "success",
+            "success",
+            "success"
+          ],
+          "stage": [
+            "success",
+            "success",
+            "success",
+            "success",
+            "success"
+          ],
+          "http_status": [
+            302,
+            302,
+            302,
+            302,
+            302
+          ],
+          "ttfb_ms": [
+            443.139,
+            496.485,
+            463.66,
+            464.61,
+            452.018
+          ]
+        }
+      }
+    }
+  ]
+}

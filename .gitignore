@@ -6,4 +6,14 @@ __pycache__/
 frontend/node_modules/
 .env
 .env.*
+/tmp/
+
+# 课程材料仅保留在本机
+/docs/课程汇报/
+*.ppt
+*.pptx
+*开题报告*.pdf
+*答辩*.pdf
+*课程汇报*.pdf
+~$*
 
